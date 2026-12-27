@@ -1,4 +1,4 @@
 ---
 deployment:
   tasks:
-    - '/bin/sh tools/build.sh && /bin/sh tools/deploy.sh --target /home/azizmohammadii/public_html/theblackhat.ir/'
+    - '/bin/sh tools/build.sh && /bin/sh tools/deploy.sh --apply --target /home/azizmohammadii/public_html/theblackhat.ir/'
