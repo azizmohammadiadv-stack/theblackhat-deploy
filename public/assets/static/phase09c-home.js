@@ -1,0 +1,42 @@
+window.BH09CMarks=[{"text": "؟", "style": "--size:76px;--small:56px;--color:var(--ink);--delay:260ms;--duration:1830ms;--x:-148px;--y:-260px;--mx:-92px;--my:-182px;--xs:-93px;--ys:-190px;--mxs:-59px;--mys:-133px;--r:-17deg;--r2:-27deg"}, {"text": "!", "style": "--size:64px;--small:46px;--color:var(--sage);--delay:340ms;--duration:1800ms;--x:127px;--y:-277px;--mx:79px;--my:-194px;--xs:80px;--ys:-202px;--mxs:51px;--mys:-141px;--r:13deg;--r2:21deg"}, {"text": "✦", "style": "--size:35px;--small:26px;--color:var(--ink);--delay:450ms;--duration:1580ms;--x:-233px;--y:-115px;--mx:-144px;--my:-80px;--xs:-147px;--ys:-84px;--mxs:-93px;--mys:-59px;--r:-25deg;--r2:-40deg"}, {"text": "✧", "style": "--size:30px;--small:24px;--color:var(--sage);--delay:510ms;--duration:1630ms;--x:220px;--y:-150px;--mx:136px;--my:-105px;--xs:139px;--ys:-110px;--mxs:88px;--mys:-76px;--r:22deg;--r2:35deg"}, {"text": "؟", "style": "--size:44px;--small:32px;--color:var(--sage);--delay:680ms;--duration:1650ms;--x:198px;--y:-218px;--mx:123px;--my:-153px;--xs:125px;--ys:-159px;--mxs:79px;--mys:-111px;--r:26deg;--r2:42deg"}, {"text": "!", "style": "--size:42px;--small:30px;--color:var(--ink);--delay:720ms;--duration:1630ms;--x:-190px;--y:-188px;--mx:-118px;--my:-132px;--xs:-120px;--ys:-137px;--mxs:-76px;--mys:-96px;--r:-20deg;--r2:-32deg"}, {"text": "✳", "style": "--size:25px;--small:21px;--color:var(--ink);--delay:550ms;--duration:1520ms;--x:20px;--y:-303px;--mx:12px;--my:-212px;--xs:13px;--ys:-221px;--mxs:8px;--mys:-155px;--r:45deg;--r2:72deg"}, {"text": "✦", "style": "--size:22px;--small:19px;--color:var(--sage);--delay:820ms;--duration:1480ms;--x:-83px;--y:-205px;--mx:-51px;--my:-144px;--xs:-52px;--ys:-150px;--mxs:-33px;--mys:-105px;--r:-33deg;--r2:-53deg"}, {"text": "✧", "style": "--size:22px;--small:18px;--color:var(--ink);--delay:910ms;--duration:1400ms;--x:94px;--y:-180px;--mx:58px;--my:-126px;--xs:59px;--ys:-131px;--mxs:38px;--mys:-92px;--r:30deg;--r2:48deg"}, {"text": "•", "style": "--size:20px;--small:16px;--color:var(--ink);--delay:400ms;--duration:1520ms;--x:-260px;--y:-54px;--mx:-161px;--my:-38px;--xs:-164px;--ys:-39px;--mxs:-104px;--mys:-28px;--r:-2deg;--r2:-3deg"}, {"text": "•", "style": "--size:19px;--small:15px;--color:var(--sage);--delay:630ms;--duration:1460ms;--x:265px;--y:-66px;--mx:164px;--my:-46px;--xs:167px;--ys:-48px;--mxs:106px;--mys:-34px;--r:15deg;--r2:24deg"}, {"text": "✦", "style": "--size:16px;--small:13px;--color:var(--ink);--delay:980ms;--duration:1270ms;--x:-26px;--y:-273px;--mx:-16px;--my:-191px;--xs:-16px;--ys:-199px;--mxs:-10px;--mys:-139px;--r:40deg;--r2:64deg"}];
+/* V2 approved introduction. No sound, external requests or persistent tracking. */
+(()=>{
+ 'use strict';
+ const root=document.documentElement,key='blackhat-intro-v2-entered',reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ const isHome=/^(?:\/|\/index\.html|\/en\/|\/en\/index\.html)$/.test(location.pathname);
+ if(!isHome)return;
+ let seen=false,storage=true;try{seen=sessionStorage.getItem(key)==='1'}catch{storage=false}
+ let internalReturn=false;try{const ref=new URL(document.referrer);internalReturn=ref.origin===location.origin}catch{}
+ const nav=performance.getEntriesByType('navigation')[0];
+ const skip=seen||!storage||!!location.hash||internalReturn||nav?.type==='back_forward'||reduced.matches;
+ if(skip){if(storage)try{sessionStorage.setItem(key,'1')}catch{};return;}
+ root.classList.add('bh-intro-pending');
+ // Fail open if initialization is unexpectedly interrupted.
+ const failOpen=setTimeout(()=>root.classList.remove('bh-intro-pending'),5000);
+ const init=()=>{
+  if(!document.body.classList.contains('phase09c-home')){root.classList.remove('bh-intro-pending');clearTimeout(failOpen);return;}
+  const en=root.lang==='en',intro=document.createElement('div');intro.id='bh-intro';intro.className='bh-intro';intro.setAttribute('role','dialog');intro.setAttribute('aria-modal','true');intro.setAttribute('aria-labelledby','bh-intro-prompt');intro.setAttribute('data-no-locale','true');
+  intro.innerHTML='<div class="intro-gate"><button class="intro-hat-button" type="button"><img class="intro-hat" src="/assets/media/phase09c/identity/hat-only.png" width="513" height="414" alt="" decoding="async"></button><p class="intro-prompt" id="bh-intro-prompt"></p></div>';
+  const button=intro.querySelector('button'),prompt=intro.querySelector('.intro-prompt');
+  button.setAttribute('aria-label',en?'Enter THE BLACK HAT':'ورود به وب‌سایت کلاه‌مشکی');prompt.textContent=en?'Click the hat to enter.':'برای شروع، روی کلاه کلیک کنید.';
+  const marks=window.BH09CMarks||[];
+  for(const item of marks){const mark=document.createElement('span');mark.className='intro-mark';mark.setAttribute('aria-hidden','true');mark.textContent=item.text;mark.style.cssText=item.style.replaceAll('var(--ink)','var(--intro-ink)').replaceAll('var(--sage)','var(--intro-sage)');button.append(mark);}
+  const body=document.body,scroll={x:scrollX,y:scrollY},oldStyle=body.getAttribute('style'),previous=[...body.children].map(el=>[el,el.inert]);
+  previous.forEach(([el])=>{if(!['SCRIPT','STYLE','LINK'].includes(el.tagName))el.inert=true});
+  body.style.position='fixed';body.style.top=-scroll.y+'px';body.style.left='0';body.style.right='0';body.style.width='100%';body.style.overflow='hidden';body.append(intro);root.classList.remove('bh-intro-pending');clearTimeout(failOpen);
+  let busy=false,closed=false,timers=[];
+  function finish(){
+   if(closed)return;closed=true;timers.forEach(clearTimeout);intro.remove();previous.forEach(([el,inert])=>el.inert=inert);
+   if(oldStyle===null)body.removeAttribute('style');else body.setAttribute('style',oldStyle);
+   root.classList.remove('bh-intro-pending');try{sessionStorage.setItem(key,'1')}catch{}
+   document.removeEventListener('keydown',keys,true);reduced.removeEventListener('change',onReduced);
+   const home=document.getElementById('home');home?.setAttribute('tabindex','-1');home?.focus({preventScroll:true});
+   scrollTo(scroll.x,scroll.y);if(!reduced.matches&&!body.classList.contains('motion-off'))window.BHSteamResume?.();
+  }
+  function enter(){if(busy||closed)return;busy=true;button.setAttribute('aria-disabled','true');if(reduced.matches){finish();return}intro.classList.add('intro-burst');timers.push(setTimeout(()=>intro.classList.add('intro-leaving'),2410),setTimeout(finish,2850));}
+  function keys(e){if(closed)return;if(e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();finish()}else if(e.key==='Tab'){e.preventDefault();button.focus({preventScroll:true})}}
+  function onReduced(){if(reduced.matches)finish()}
+  button.addEventListener('click',enter);document.addEventListener('keydown',keys,true);reduced.addEventListener('change',onReduced);button.focus({preventScroll:true});
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();

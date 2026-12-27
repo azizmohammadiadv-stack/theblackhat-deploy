@@ -1,0 +1,17 @@
+// Independent review controls. No analytics, storage, network submission or generated media.
+(()=>{
+ document.body.classList.add('js');
+ const menu=document.querySelector('#menu-toggle'),header=document.querySelector('.header');
+ // Original pages retain their own menu/motion listeners. New review pages need these fallbacks.
+ const inherited=!!document.querySelector('script[data-shared-behavior]');
+ if(!inherited&&menu&&header){menu.addEventListener('click',()=>{const v=header.classList.toggle('menu-open');menu.setAttribute('aria-expanded',String(v))});const motion=document.querySelector('#motion-toggle');motion?.addEventListener('click',()=>{const off=document.body.classList.toggle('motion-off');motion.setAttribute('aria-pressed',String(off));motion.textContent=off?'فعال کردن حرکت‌ها':'توقف حرکت‌ها'})}
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.e-nav details[open]').forEach(x=>x.open=false);header?.classList.remove('menu-open');menu?.setAttribute('aria-expanded','false');menu?.focus()}});
+ document.querySelectorAll('.e-nav a').forEach(a=>a.addEventListener('click',()=>{header?.classList.remove('menu-open');menu?.setAttribute('aria-expanded','false')}));
+ document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{const filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));let n=0;document.querySelectorAll('.e-drawer').forEach(drawer=>{let count=0;drawer.querySelectorAll('.e-case-card').forEach(c=>{const show=filter==='همه'||c.dataset.tags.includes(filter);c.hidden=!show;if(show){count++;n++}});drawer.hidden=!count;if(filter!=='همه'&&count)drawer.open=true});const state=document.querySelector('#e-filter-state');if(state)state.textContent=filter+' · '+n+' پرونده';}));
+ const needs=document.querySelector('#mirror .needs');if(needs){const rows=[...needs.children];if(rows.length===6){let current=0;const controls=document.createElement('div');controls.className='e-carousel-controls';controls.innerHTML='<button type="button" aria-label="موقعیت قبلی">→</button><span role="status" aria-live="polite"></span><button type="button" aria-label="موقعیت بعدی">←</button>';needs.after(controls);const show=()=>{rows.forEach((x,i)=>x.hidden=i!==current);controls.querySelector('span').textContent=(current+1)+' / 6'};controls.firstElementChild.addEventListener('click',()=>{current=(current+5)%6;show()});controls.lastElementChild.addEventListener('click',()=>{current=(current+1)%6;show()});show()}}
+ if(/(?:\/|\/index\.html)$/.test(location.pathname)){
+  const holder=document.querySelector('#witnesses .e-witnesses');const quotes=holder?[...holder.querySelectorAll('blockquote')]:[];
+  if(quotes.length>1){let at=0;holder.classList.add('e-home-witnesses');const controls=document.createElement('div');controls.className='e-carousel-controls';controls.innerHTML='<button type="button" aria-label="توصیه‌نامه قبلی">→</button><span role="status" aria-live="polite"></span><button type="button" aria-label="توصیه‌نامه بعدی">←</button>';holder.after(controls);const show=()=>{quotes.forEach((q,i)=>q.hidden=i!==at);controls.querySelector('span').textContent=(at+1)+' / '+quotes.length};controls.firstElementChild.addEventListener('click',()=>{at=(at-1+quotes.length)%quotes.length;show()});controls.lastElementChild.addEventListener('click',()=>{at=(at+1)%quotes.length;show()});show()}
+ }
+ // Complete bilingual routes and copy are owned by locale-final.js.
+})();

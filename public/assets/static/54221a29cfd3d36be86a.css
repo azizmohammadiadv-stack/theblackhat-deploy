@@ -1,0 +1,41 @@
+
+.a-art-installed .a-art-figure{margin:0;min-width:0}
+.a-art-installed .a-art-figure>img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;filter:none;mix-blend-mode:normal;background:transparent;max-height:none}
+.a-art-installed .a-art-figure figcaption{font-size:11px;line-height:1.9;margin-top:12px;color:#625b50}
+.a-art-installed .a-art-figure figcaption a{display:inline-flex;align-items:center;min-height:44px;line-height:1.9;margin-inline-start:8px}
+.a-art-installed .a-art-support{max-width:533.67px;margin:26px auto 0}
+.a-art-installed .a-preserved-portfolio{max-width:620px;margin:28px auto 0}
+.a-art-installed .a-preserved-portfolio img{background:transparent;filter:none;mix-blend-mode:normal}
+.a-art-installed main>.a-camera-start{background:#171717;color:#f8f6f1;padding:32px!important}
+.a-art-installed .a-camera-layout{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:30px 50px;align-items:center}
+.a-art-installed .a-camera-copy,.a-art-installed .a-camera-context{min-width:0}
+.a-art-installed .a-camera-copy h1{font-size:clamp(34px,4vw,58px);line-height:1.55}
+.a-art-installed .a-camera-copy p{font-size:19px;line-height:2;margin-top:24px}
+.a-art-installed .a-camera-figure{background:#f8f6f1;color:#242321}
+.a-art-installed .a-camera-figure figcaption{padding:0 16px 12px;color:#575149}
+.a-art-installed .a-camera-context{grid-column:1/-1;border-top:1px solid #5e5a53;padding-top:24px}
+.a-art-installed .a-camera-context p{max-width:100%;font-size:15px;line-height:2}
+.a-art-installed .a-camera-context a{display:inline-flex;align-items:center;min-height:44px;color:inherit}
+.a-art-installed .a-camera-context .e-missing{border-color:#777268;color:#d9d4c9;font-size:13px}
+@media(max-width:800px){
+ .a-art-installed .a-art-figure figcaption{font-size:12px;margin-top:8px}
+ .a-art-installed .a-art-figure figcaption a{font-size:13px}
+ .a-art-installed .a-art-support,.a-art-installed .a-preserved-portfolio{max-width:100%;margin-top:22px}
+ .a-art-installed main>.a-camera-start{padding:22px 0!important}
+ .a-art-installed .a-camera-layout{grid-template-columns:minmax(0,1fr);gap:24px}
+ .a-art-installed .a-camera-copy,.a-art-installed .a-camera-context{padding-inline:20px}
+ .a-art-installed .a-camera-copy h1{font-size:31px}
+ .a-art-installed .a-camera-copy p{font-size:17px;margin-top:18px}
+ .a-art-installed .a-camera-context p{font-size:14px}
+}
+.art-pack-review{font-family:Tahoma,Arial,sans-serif;background:#f8f6f1;color:#242321;margin:0;line-height:1.9}
+.art-pack-review main{width:min(1200px,calc(100% - 44px));margin:auto;padding:35px 0 70px}
+.art-pack-review h1{font-size:clamp(26px,4vw,44px);line-height:1.7}
+.art-pack-review a{color:inherit}
+.art-pack-review nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin:28px 0}
+.art-pack-review section{padding-block:30px;margin-top:28px;border-top:1px solid #bab2a6}
+.art-pack-review figure{margin:24px 0 0}
+.art-pack-review figure img{display:block;width:100%;height:auto;object-fit:contain;background:#f8f6f1}
+.art-pack-review figcaption{font-size:13px;line-height:1.9;margin-top:18px}
+.art-pack-review .a-source-links{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}
+.art-pack-review .a-source-links a{display:inline-flex;align-items:center;min-height:44px}

@@ -1,0 +1,7 @@
+/* Header-only integration; the approved production menu stylesheet is unchanged. */
+.header .wordmark[data-09c-logo]{display:flex;align-items:center;justify-content:center;flex:none;min-height:44px;width:180px;padding:0;line-height:1}
+.header .wordmark[data-09c-logo]>.home-brand-logo{display:block;width:180px;height:60px;max-width:100%;object-fit:contain;filter:none;mix-blend-mode:normal}
+@media(max-width:800px){.header .wordmark[data-09c-logo]{width:144px}.header .wordmark[data-09c-logo]>.home-brand-logo{width:144px;height:48px}}
+
+/* 09C.1: open towards the available desktop space; preserve all menu dimensions. */
+@media(min-width:801px){.e-nav .e-room-menu{inset-inline-start:auto;inset-inline-end:0}}

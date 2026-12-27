@@ -1,0 +1,47 @@
+
+html:has(body[data-g2]){scroll-padding-top:96px}
+body[data-g2] .g-review-bar[hidden]{display:none!important}
+body[data-g2] .g-steam-group .g-component-controls[hidden]{display:none!important}
+body[data-g2] .hero-art{position:relative}
+.g2-motion-pause{position:absolute;inset-inline-end:0;top:0;min-width:44px;min-height:44px;background:var(--paper,#fff);color:var(--ink,#222);border:1px solid #c8c2b9;border-radius:50%;font:600 16px/1 Arial;cursor:pointer;z-index:1}
+.g2-motion-pause[hidden]{display:none}
+body[data-g2] .g-socrates{width:min(480px,100%);grid-template-columns:96px minmax(0,1fr);gap:20px;padding-top:22px;border-top:2px solid #7d756b}
+body[data-g2] .g-socrates>img{width:96px;height:140px}
+body[data-g2] .g-socrates p{font-size:18px!important}
+body[data-g2] .phase-socrates{grid-template-columns:92px minmax(0,1fr);max-width:480px}
+body[data-g2] .phase-socrates .locked-socrates{width:92px;height:134px}
+body[data-g2] .phase-socrates.g2-socrates-awaiting{visibility:hidden;opacity:0}
+body[data-g2] #socrates{display:block!important;max-width:480px}
+body[data-g2] #socrates[hidden]{display:none!important}
+body[data-g2] #socrates .socrates-preview-art{width:96px;height:140px}
+
+@property --g2-r1{syntax:'<percentage>';inherits:false;initial-value:0%}
+@property --g2-r2{syntax:'<percentage>';inherits:false;initial-value:0%}
+@property --g2-r3{syntax:'<percentage>';inherits:false;initial-value:0%}
+body[data-g2] .g-darkness{--g2-r1:0%;--g2-r2:0%;--g2-r3:0%;mask-image:radial-gradient(ellipse var(--g2-r1) calc(var(--g2-r1)*1.45) at 15% 53%,transparent 97%,#000 100%),radial-gradient(ellipse var(--g2-r2) calc(var(--g2-r2)*1.45) at 45% 50%,transparent 97%,#000 100%),radial-gradient(ellipse var(--g2-r3) calc(var(--g2-r3)*1.45) at 88% 67%,transparent 97%,#000 100%);mask-composite:intersect;mask-repeat:no-repeat}
+body[data-g2] .g-elephant-stage[data-g-ready=true] .g-darkness{transition:opacity 800ms ease,--g2-r1 450ms ease,--g2-r2 450ms ease,--g2-r3 450ms ease}
+body[data-g2] [data-g2-window1=true] .g-darkness{--g2-r1:15%}
+body[data-g2] [data-g2-window2=true] .g-darkness{--g2-r2:15%}
+body[data-g2] [data-g2-window3=true] .g-darkness{--g2-r3:13%}
+.g2-light-controls{min-height:104px;align-content:start}
+.g2-light-controls .g-light-status{flex-basis:100%}
+.g2-light-choice[aria-pressed=true]{background:#222;color:#fff}
+body[data-g2] .role-card{position:relative;outline:1px solid transparent;outline-offset:7px;transition:outline-color 150ms ease}
+body[data-g2] .role-card[data-g2-active=true]{outline-color:#777065}
+.g2-choice-heading{font:inherit;text-align:inherit;color:inherit;line-height:inherit;border:0;border-bottom:1px solid transparent;background:transparent;padding:4px 0;min-height:44px;cursor:pointer}
+.g2-choice-heading[aria-pressed=true]{border-bottom-color:currentColor}
+body[data-g2] .ingredients>[data-g2-active=true],body[data-g2] .puzzle-grid>[data-g2-active=true]{border-top:2px solid #292724;background:#eeebe3}
+body[data-g2] .ingredients>div,body[data-g2] .puzzle-grid>article{transition:background-color 180ms ease}
+.g2-inline-ingredient{font:inherit;line-height:inherit;background:transparent;color:inherit;border:0;border-bottom:1px dashed #8a8176;padding:6px 3px;min-height:44px;cursor:pointer}
+.g2-inline-ingredient[aria-pressed=true]{background:#252422;color:#fff;border-bottom-style:solid}
+.g2-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:12px;font-size:12px}
+.g2-controls button{font:inherit;min-height:44px;padding:8px 14px;border:1px solid #b1a99e;background:transparent;color:inherit;cursor:pointer}
+.g2-controls button:disabled{opacity:.45;cursor:default}
+body[data-g2] .p4-motion-change,body[data-g2] .changed{animation:none!important}
+body[data-g2] .g2-contact-cta{position:relative}
+body[data-g2] .g2-contact-cta:after{content:'';position:absolute;inset:4px;border:1px solid currentColor;opacity:0;pointer-events:none;transition:opacity 180ms ease}
+body[data-g2] .g2-contact-cta:hover:after,body[data-g2] .g2-contact-cta:focus-visible:after{opacity:.65}
+.g2-choice-heading:focus-visible,.g2-inline-ingredient:focus-visible,.g2-controls button:focus-visible,.g2-motion-pause:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+body[data-g2].motion-off *,body[data-g2][data-g-reduced=true] *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media(max-width:800px){html:has(body[data-g2]){scroll-padding-top:100px}body[data-g2] .g-socrates{grid-template-columns:76px minmax(0,1fr);gap:14px}body[data-g2] .g-socrates>img{width:76px;height:111px}body[data-g2] .g-socrates p{font-size:16px!important}body[data-g2] .phase-socrates{grid-template-columns:72px minmax(0,1fr)}body[data-g2] .phase-socrates .locked-socrates{width:72px;height:105px}body[data-g2] #socrates .socrates-preview-art{width:76px;height:111px}.g2-light-controls{min-height:156px}.g2-motion-pause{min-height:44px;min-width:44px}}
+@media(prefers-reduced-motion:reduce){body[data-g2] *,body[data-g2] *:before,body[data-g2] *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

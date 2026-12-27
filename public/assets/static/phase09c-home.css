@@ -1,0 +1,36 @@
+/* Approved 09C assets and V2 introduction; all rules are homepage-only. */
+.phase09c-home #mirror .needs a{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:14px;text-align:center;padding:20px 8px;min-height:210px}
+.phase09c-home #mirror .home-need-icon{display:block;flex:none;width:104px;height:104px;object-fit:contain;max-width:100%;filter:none}
+.phase09c-home #evidence .home-brand-slot{min-height:62px;gap:16px;flex-wrap:wrap}
+.phase09c-home #evidence .home-client-logo{display:block;width:92px;height:48px;object-fit:contain;object-position:center;background:transparent;filter:none;mix-blend-mode:normal}
+.phase09c-home #evidence .home-client-logo[data-brand="khanoumi"],.phase09c-home #evidence .home-client-logo[data-brand="nikan-new"]{width:42px;height:42px}
+.phase09c-home #evidence .home-client-logo[data-brand="hamrah-mechanic"]{width:56px;height:48px}
+.phase09c-home #about .about-art{aspect-ratio:auto;max-height:none;max-width:300px}
+.phase09c-home #about .about-art>img{display:block;width:100%;height:auto;max-height:400px;object-fit:contain;object-position:center;filter:none}
+.phase09c-home #contact .home-contact-icon{width:32px;height:32px;flex:none;object-fit:contain;margin-inline-end:12px}
+.phase09c-home #contact .contact-links a:first-child .home-contact-icon{filter:invert(1)}
+.phase09c-home .home-cup-color{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:multiply;overflow:visible}
+.phase09c-home .g-steam-group[data-g-steam="running"] .g-steam-path{stroke:#3d3f3b;stroke-width:1.75;animation:home09c-steam 3.6s ease-in-out infinite}
+.phase09c-home .g-steam-group[data-g-steam="running"] .g-steam-second{stroke-width:1.6;animation-duration:3.9s;animation-delay:-1.7s}
+@keyframes home09c-steam{0%{opacity:0;transform:translate(0,5px)}20%{opacity:.85}60%{opacity:.64;transform:translate(2px,-7px)}100%{opacity:0;transform:translate(-1px,-18px)}}
+/* No-JS is fail-open: none of these states exist unless the introduction runs. */
+html.bh-intro-pending body{visibility:hidden}
+html.bh-intro-pending #bh-intro{visibility:visible}
+.bh-intro{--intro-paper:var(--paper,#f8f6f0);--intro-ink:#191a18;--intro-sage:#839783;position:fixed;inset:0;z-index:10000;display:grid;place-items:center;overflow:hidden;padding:32px;text-align:center;isolation:isolate;background:var(--intro-paper);color:var(--intro-ink)}
+.bh-intro .intro-gate{display:grid;place-items:center;gap:25px;position:relative}
+.bh-intro .intro-hat-button{position:relative;display:grid;place-items:center;width:clamp(145px,27vw,235px);aspect-ratio:513/414;padding:0;border:0;background:transparent;cursor:pointer;isolation:isolate;border-radius:4px;-webkit-tap-highlight-color:transparent}
+.bh-intro .intro-hat-button:focus-visible{outline:2px solid var(--intro-sage);outline-offset:12px}
+.bh-intro .intro-hat{width:100%;height:auto;display:block;position:relative;z-index:2;user-select:none;transition:transform 220ms ease}
+.bh-intro .intro-hat-button:hover:not(:disabled) .intro-hat{transform:translateY(-5px) rotate(-3deg)}
+.bh-intro .intro-prompt{font-size:clamp(13px,1.7vw,16px);font-weight:400;margin:0;transition:opacity 240ms}
+.bh-intro .intro-mark{font:700 var(--size,36px)/1 Arial,Tahoma,sans-serif;color:var(--color,var(--intro-ink));position:absolute;left:48%;top:40%;opacity:0;z-index:1;pointer-events:none;transform:translate(-50%,-50%) scale(.12);transform-origin:center}
+.bh-intro.intro-burst .intro-hat{animation:home09c-hat-toss 1500ms cubic-bezier(.2,.8,.2,1) both}
+.bh-intro.intro-burst .intro-mark{animation:home09c-fly var(--duration,1700ms) cubic-bezier(.14,.66,.28,1) var(--delay,250ms) both}
+.bh-intro.intro-burst .intro-prompt{opacity:0}
+.bh-intro.intro-leaving{animation:home09c-exit 440ms cubic-bezier(.55,.02,.85,.55) both}
+@keyframes home09c-hat-toss{0%{transform:rotate(0) scale(1)}15%{transform:rotate(-9deg) translateY(7px) scale(.93)}32%{transform:rotate(10deg) translateY(-18px) scale(1.09)}50%{transform:rotate(-5deg) translateY(-5px) scale(1.035)}72%{transform:rotate(2deg) translateY(-1px) scale(1.01)}100%{transform:rotate(0) scale(1)}}
+@keyframes home09c-fly{0%{opacity:0;transform:translate(-50%,-50%) scale(.12) rotate(0)}12%{opacity:1}52%{opacity:1;transform:translate(-50%,-50%) translate(var(--mx),var(--my)) scale(1.08) rotate(var(--r))}77%{opacity:.95}100%{opacity:0;transform:translate(-50%,-50%) translate(var(--x),var(--y)) scale(.7) rotate(var(--r2))}}
+@keyframes home09c-exit{0%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.07)}}
+@media(max-width:800px){.phase09c-home #mirror .needs a{min-height:216px;gap:12px;padding:18px 4px}.phase09c-home #mirror .home-need-icon{width:84px;height:84px}.phase09c-home #about .about-art{max-width:220px}.phase09c-home #evidence .home-client-logo{width:80px;height:42px}}
+@media(max-width:500px){.bh-intro{padding:24px}.bh-intro .intro-mark{--x:var(--xs);--y:var(--ys);--mx:var(--mxs);--my:var(--mys);font-size:var(--small,24px)}}
+@media(prefers-reduced-motion:reduce){.bh-intro *{animation:none!important;transition:none!important}.phase09c-home .g-steam-layer{display:none!important}}

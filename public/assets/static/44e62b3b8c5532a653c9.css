@@ -1,0 +1,96 @@
+
+.detective-page .chapter{text-align:right}
+.detective-page .office-crumb{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--muted);margin-bottom:20px;align-items:center}
+.office-crumb a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.detective-page .hero{padding-block:42px 28px}
+.detective-page .split{display:grid;grid-template-columns:1.28fr .72fr;align-items:center;gap:64px}
+.detective-page .hero .role{font-weight:600;font-size:17px;margin-bottom:12px}
+.detective-page .hero h1{font-size:clamp(34px,3.4vw,49px);line-height:1.55;letter-spacing:-1px;margin-bottom:20px}
+.detective-page .hero h1 span{display:block;font-size:clamp(23px,2.1vw,30px);line-height:1.7;margin-top:8px;font-weight:600}
+.detective-page .art{display:block;max-width:100%;width:100%;height:auto;object-fit:contain;object-position:center;margin-inline:auto}
+.detective-page .hero .split{grid-template-columns:1.1fr 1fr;gap:48px}
+.detective-page .heroart{height:auto;max-height:none;aspect-ratio:3/2;object-fit:contain;background:transparent;border:0;box-shadow:none;filter:none}
+.detective-page .hero-signature{margin-top:30px}
+.detective-page .hero-signature small{font:10px/1.8 Arial,sans-serif;direction:ltr}
+.detective-page .hero .actions .text-link{padding-top:0;font-weight:600}
+.detective-page #investigation{background:#fff}
+.detective-page .service-detail .split{grid-template-columns:1.6fr .8fr;gap:68px}
+.detective-page .service-detail.alt .split{grid-template-columns:.8fr 1.6fr}
+.detective-page .service-detail.alt .copy{grid-column:2;grid-row:1}
+.detective-page .service-detail.alt .art{grid-column:1;grid-row:1}
+.detective-page .service-detail .art{max-height:250px;max-width:95%}
+.detective-page .professional{font-size:18px;font-weight:600;margin:6px 0 16px}
+.detective-page .copy>p{font-size:16px;line-height:2}
+.detective-page .suitable{font-size:13px;color:var(--muted);margin-top:16px}
+.detective-page .outputs{border-top:1px solid var(--line);margin-top:24px;padding-top:14px}
+.detective-page .outputs h3{font-size:15px;margin-bottom:8px}
+.detective-page .outgrid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 20px;font-size:14px}
+.detective-page .outgrid li:before{content:'·';margin-inline-end:8px;font-weight:700}
+.detective-page #method{background:#efebe2}
+.detective-page .steps{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.detective-page .step{border-top:1px solid #a9a198;padding-top:14px;min-width:0}
+.detective-page .stepnum{font:30px/1.3 Arial,sans-serif;color:var(--muted);margin-bottom:8px}
+.detective-page .step h3{font-size:18px;margin-bottom:6px}
+.detective-page .step p{font-size:13px;line-height:1.9;color:var(--muted)}
+.detective-page .caseshead{display:grid;grid-template-columns:1fr 95px;align-items:center;gap:30px;margin-bottom:24px}
+.detective-page .caseshead .art{height:85px}
+.detective-page .sectionhead h2{margin-bottom:12px}
+.detective-page .office-case-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 34px}
+.detective-page .office-case .case-art{height:172px;aspect-ratio:auto;margin-bottom:14px}
+.detective-page .office-case h3{font-size:22px;margin-bottom:8px}
+.detective-page .office-case>p{font-size:15px}
+.detective-page .office-case .pending{overflow-wrap:anywhere}
+.detective-page .office-case .unavailable{margin-top:8px}
+.detective-page .footlink{margin-top:24px}
+.detective-page .footlink a{display:inline-flex;align-items:center;padding:0;font-size:14px}
+.detective-page .final-cta{background:#fff}
+.detective-page .final-cta .split{grid-template-columns:1.5fr .5fr}
+.detective-page .final-cta .art{max-height:165px}
+.detective-page .final-cta h2{margin-bottom:16px}
+.detective-page .final-cta p{max-width:800px;font-size:16px;line-height:2}
+.detective-page .final-cta .button{margin-top:22px}
+.detective-page .email-note{margin-top:12px}
+.detective-page .socrates{clear:both}
+.detective-page:not(.disclosures-ready) .case-toggle{display:none}
+@media(max-width:1100px){.detective-page .split,.detective-page .service-detail .split,.detective-page .service-detail.alt .split{gap:36px}.detective-page .step h3{font-size:16px}}
+@media(max-width:800px){
+ .detective-page .hero{padding-block:22px 24px}
+ .detective-page .office-crumb{font-size:11px;gap:6px;margin-bottom:10px}
+ .detective-page .split,.detective-page .service-detail .split,.detective-page .service-detail.alt .split,.detective-page .final-cta .split{grid-template-columns:minmax(0,1fr);gap:20px}
+ .detective-page .hero .role{font-size:15px;margin-bottom:12px}
+ .detective-page .hero h1{font-size:34px;letter-spacing:-.7px;margin-bottom:16px}
+ .detective-page .hero h1 span{font-size:23px;margin-top:6px}
+ .detective-page .hero .split{grid-template-columns:minmax(0,1fr);gap:16px}
+ .detective-page .heroart{height:auto;max-height:none;max-width:330px;aspect-ratio:3/2}
+ .detective-page .hero-signature{margin-top:18px}
+ .detective-page .hero-signature small{display:block;margin-top:8px}
+ .detective-page .service-detail.alt .copy,.detective-page .service-detail.alt .art{grid-column:auto;grid-row:auto}
+ .detective-page .service-detail .art{max-height:155px;max-width:220px}
+ .detective-page .professional{font-size:16px;margin:6px 0 12px}
+ .detective-page .outputs{margin-top:16px;padding-top:12px}
+ .detective-page .outgrid{grid-template-columns:minmax(0,1fr);gap:3px;font-size:15px}
+ .detective-page .steps{grid-template-columns:minmax(0,1fr);gap:0;margin-top:20px}
+ .detective-page .step{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 12px;padding:12px 0;align-items:start}
+ .detective-page .stepnum{font-size:25px;grid-row:1/3;margin:0}
+ .detective-page .step h3{font-size:17px;margin:0}
+ .detective-page .step p{grid-column:2;font-size:14px}
+ .detective-page .caseshead{grid-template-columns:minmax(0,1fr);margin-bottom:18px;gap:0}
+ .detective-page .caseshead .art{display:none}
+ .detective-page .office-case-grid{display:block}
+ .detective-page .office-case .case-art{height:130px}
+ .detective-page .office-case h3{font-size:19px}
+ .detective-page .office-case>p{font-size:14px}
+ .detective-page .final-cta .art{max-height:115px;max-width:150px}
+ .detective-page .final-cta .button{margin-top:18px}
+}
+
+
+.detective-page .service-detail .art{max-width:100%;max-height:290px}
+.detective-page .caseshead{grid-template-columns:minmax(0,1fr) clamp(100px,8vw,115px)}
+.detective-page .caseshead .art{height:100px}
+.detective-page .final-cta .art{max-height:190px}
+@media(max-width:800px){
+ .detective-page .service-detail .art{max-width:min(100%,clamp(240px,65vw,280px));max-height:185px}
+ .detective-page .caseshead{grid-template-columns:minmax(0,1fr)}
+ .detective-page .final-cta .art{max-width:min(100%,clamp(165px,45vw,190px));max-height:135px}
+}
