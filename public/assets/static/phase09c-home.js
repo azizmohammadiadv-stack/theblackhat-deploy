@@ -18,7 +18,7 @@ window.BH09CMarks=[{"text": "؟", "style": "--size:76px;--small:56px;--color:var
   const en=root.lang==='en',intro=document.createElement('div');intro.id='bh-intro';intro.className='bh-intro';intro.setAttribute('role','dialog');intro.setAttribute('aria-modal','true');intro.setAttribute('aria-labelledby','bh-intro-prompt');intro.setAttribute('data-no-locale','true');
   intro.innerHTML='<div class="intro-gate"><button class="intro-hat-button" type="button"><img class="intro-hat" src="/assets/media/phase09c/identity/hat-only.png" width="513" height="414" alt="" decoding="async"></button><p class="intro-prompt" id="bh-intro-prompt"></p></div>';
   const button=intro.querySelector('button'),prompt=intro.querySelector('.intro-prompt');
-  button.setAttribute('aria-label',en?'Enter THE BLACK HAT':'ورود به وب‌سایت کلاه‌مشکی');prompt.textContent=en?'Click the hat to enter.':'برای شروع، روی کلاه کلیک کنید.';
+  button.setAttribute('aria-label',en?'Enter THE BLACK HAT':'ورود به وب‌سایت کلاه‌مشکی');prompt.textContent=en?'Tap the hat.':'روی کلاه ضربه بزنید.';
   const marks=window.BH09CMarks||[];
   for(const item of marks){const mark=document.createElement('span');mark.className='intro-mark';mark.setAttribute('aria-hidden','true');mark.textContent=item.text;mark.style.cssText=item.style.replaceAll('var(--ink)','var(--intro-ink)').replaceAll('var(--sage)','var(--intro-sage)');button.append(mark);}
   const body=document.body,scroll={x:scrollX,y:scrollY},oldStyle=body.getAttribute('style'),previous=[...body.children].map(el=>[el,el.inert]);
@@ -39,4 +39,25 @@ window.BH09CMarks=[{"text": "؟", "style": "--size:76px;--small:56px;--color:var
   button.addEventListener('click',enter);document.addEventListener('keydown',keys,true);reduced.addEventListener('change',onReduced);button.focus({preventScroll:true});
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+
+/* Homepage-only labels and continuous steam; no change to interior motion modules. */
+(()=>{
+ const words={
+  '12001':{fa:'تق‌تق! بفرمایید.',en:'Knock, knock. Come in.'},
+  '12002':{fa:'پیام در واتساپ',en:'Message on WhatsApp'},
+  '12003':{fa:'در با نشان کلاه‌مشکی',en:'Door with the Black Hat mark'}
+ };
+ if(window.BH_COPY)for(const [id,pair] of Object.entries(words)){window.BH_COPY.units[id]=pair;window.BH_COPY.strings[pair.fa]=pair.en;}
+ document.addEventListener('DOMContentLoaded',()=>{
+  if(!document.body.classList.contains('phase09d-home'))return;
+  const group=document.querySelector('#home .g-steam-group');if(!group)return;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)');let visible=false;
+  function sync(){const stopped=reduce.matches||document.hidden||document.body.classList.contains('motion-off')||document.body.dataset.gReduced==='true'||!visible;group.dataset.homeSteam=stopped?'stopped':'running';}
+  const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting&&entries[0].intersectionRatio>=.08;sync()},{threshold:[0,.08]});observer.observe(group.querySelector('figure'));
+  reduce.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);
+  const changes=new MutationObserver(sync);changes.observe(document.body,{attributes:true,attributeFilter:['class','data-g-reduced']});
+  addEventListener('pagehide',()=>{observer.disconnect();changes.disconnect();group.dataset.homeSteam='stopped'},{once:true});
+  sync();
+ });
 })();

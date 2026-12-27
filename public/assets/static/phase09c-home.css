@@ -34,3 +34,76 @@ html.bh-intro-pending #bh-intro{visibility:visible}
 @media(max-width:800px){.phase09c-home #mirror .needs a{min-height:216px;gap:12px;padding:18px 4px}.phase09c-home #mirror .home-need-icon{width:84px;height:84px}.phase09c-home #about .about-art{max-width:220px}.phase09c-home #evidence .home-client-logo{width:80px;height:42px}}
 @media(max-width:500px){.bh-intro{padding:24px}.bh-intro .intro-mark{--x:var(--xs);--y:var(--ys);--mx:var(--mxs);--my:var(--mys);font-size:var(--small,24px)}}
 @media(prefers-reduced-motion:reduce){.bh-intro *{animation:none!important;transition:none!important}.phase09c-home .g-steam-layer{display:none!important}}
+
+/* 09D: homepage only. Shared header and interior pages are untouched. */
+.phase09d-home #mirror .mirror-layout{display:block}
+.phase09d-home #mirror .needs{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 34px}
+.phase09d-home #mirror .needs a{min-height:250px;padding:22px 10px;font-size:18px;line-height:1.9;gap:14px}
+.phase09d-home #mirror .home-need-icon{width:136px;height:136px}
+.phase09d-home .home-mirror-intro{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 28px;margin-block:12px 24px}
+.phase09d-home #mirror .home-mirror-intro>p{margin:0;max-width:none;font-size:16px;line-height:1.9}
+@media(min-width:1101px){.phase09d-home .home-mirror-intro{flex-wrap:nowrap}.phase09d-home #mirror .home-mirror-intro>p{white-space:nowrap}}
+.phase09d-home #evidence .home-brand-slot{min-height:94px;gap:20px;align-items:center}
+.phase09d-home #evidence .home-client-logo{width:190px;height:100px;object-fit:contain;background:transparent;filter:none;mix-blend-mode:normal}
+.phase09d-home #evidence .home-client-logo[data-brand="khanoumi"],.phase09d-home #evidence .home-client-logo[data-brand="nikan-new"]{width:100px;height:100px}
+.phase09d-home #evidence .home-client-logo[data-brand="hamrah-mechanic"]{width:160px;height:100px}
+/* Full eight-person desktop view, with every description and link still visible. */
+@media(min-width:1101px){
+ .phase09d-home #team{padding-block:14px}
+ .phase09d-home #team>.wrap>.section-heading{margin-bottom:8px}
+ .phase09d-home #team .section-heading>h2{font-size:28px;line-height:1.4;margin:0}
+ .phase09d-home #team .section-heading>p{font-size:13px;line-height:1.7;margin-block:4px 10px}
+ .phase09d-home #team .team-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 24px;grid-auto-rows:1fr}
+ .phase09d-home #team .role-card{padding-top:7px;gap:0;min-height:0}
+ .phase09d-home #team .role-art.has-preview-art{height:82px;width:132px;max-height:82px;margin:0 auto 4px}
+ .phase09d-home #team .role-card h3{font-size:19px;line-height:1.4;margin:0 0 4px}
+ .phase09d-home #team .role-card p,.phase09d-home #team .role-card .role-line{font-size:13.5px;line-height:1.7;font-weight:400;margin:2px 0 5px}
+ .phase09d-home #team .role-card>p:nth-of-type(2){font-size:12.5px;line-height:1.6;margin:1px 0 4px}
+ .phase09d-home #team .role-card>.pending{font-size:12px;line-height:1.6;min-height:36px;padding:5px 0 0;margin-top:auto}
+}
+@media(min-width:1101px) and (max-height:800px){.phase09d-home #team .role-art.has-preview-art{height:66px;max-height:66px}.phase09d-home #team{padding-block:10px}}
+/* Continuous only while the hero is visible and motion is allowed. */
+.phase09d-home .g-steam-group[data-home-steam="running"] .g-steam-layer{opacity:1}
+.phase09d-home .g-steam-group[data-home-steam="stopped"] .g-steam-layer{opacity:0}
+.phase09d-home .g-steam-group[data-home-steam="running"] .g-steam-path{stroke:#292d29;stroke-width:2.2;animation:home09d-steam 6.2s ease-in-out infinite}
+.phase09d-home .g-steam-group[data-home-steam="running"] .g-steam-second{stroke-width:2;animation-duration:7.3s;animation-delay:-3.6s}
+@keyframes home09d-steam{0%{opacity:0;transform:translate(0,7px)}18%{opacity:.95;transform:translate(-1px,0)}65%{opacity:.78;transform:translate(2px,-12px)}100%{opacity:0;transform:translate(-2px,-26px)}}
+/* The hat has no rectangular frame. Keyboard focus is signalled by the prompt. */
+.phase09d-home .bh-intro .intro-hat-button,.phase09d-home .bh-intro .intro-hat-button:focus,.phase09d-home .bh-intro .intro-hat-button:focus-visible{border:0!important;outline:none!important;box-shadow:none!important;border-radius:0;background:transparent}
+.phase09d-home .bh-intro .intro-hat-button:before,.phase09d-home .bh-intro .intro-hat-button:after{display:none!important}
+.phase09d-home .bh-intro .intro-hat-button:focus-visible~.intro-prompt{text-decoration:underline;text-underline-offset:.35em}
+/* Hover conveys movement, without changing the paper or adding a shadow. */
+.phase09d-home .home-service-link,.phase09d-home .needs a,.phase09d-home .e-case-card,.phase09d-home .role-card,.phase09d-home .home-contact-icons a{transition:transform .18s ease;background:transparent;box-shadow:none}
+.phase09d-home .home-service-link:hover,.phase09d-home .needs a:hover,.phase09d-home .e-case-card:hover,.phase09d-home .role-card:hover,.phase09d-home .home-contact-icons a:hover,.phase09d-home .home-service-link:focus-visible,.phase09d-home .needs a:focus-visible,.phase09d-home .e-case-card:focus-within,.phase09d-home .role-card:focus-within,.phase09d-home .home-contact-icons a:focus-visible{background:transparent!important;box-shadow:none!important;transform:translateY(-3px)}
+.phase09d-home #team .role-card[data-g2-active="true"]{background:transparent;box-shadow:none;outline-color:transparent}
+.phase09d-home #contact .contact-layout{grid-template-columns:minmax(0,1fr) minmax(240px,340px);gap:64px;align-items:center}
+.phase09d-home .home-contact-scene{width:100%;max-width:320px;justify-self:center;display:flex;align-items:center;flex-direction:column;gap:12px}
+.phase09d-home .home-door-stage{position:relative;width:260px;max-width:100%;aspect-ratio:675/1265;overflow:hidden;background:transparent;margin:0}
+.phase09d-home .home-door-source{position:absolute;display:block;width:151.703704%;height:121.422925%;max-width:none;left:-25.925926%;top:-8.695652%;object-fit:fill;clip-path:polygon(17.1% 7.25%,83.1% 7.15%,82.3% 10.4%,81% 10.7%,81% 86.8%,82.1% 87%,82.1% 89.6%,18.1% 89.6%,18% 87%,19% 86.8%,19% 10.5%,18.1% 10.3%)}
+.phase09d-home #contact .home-contact-icons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;max-width:320px;gap:10px;margin:0}
+.phase09d-home #contact .home-contact-icons a,.phase09d-home #contact .home-contact-icons a:first-child{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:5px;min-height:64px;padding:4px 0;border:0;background:transparent;color:var(--ink);font-size:12px;line-height:1.7;text-align:center;text-decoration:none;font-weight:400}
+.phase09d-home #contact .home-contact-icons a:hover{outline:none}
+.phase09d-home #contact .home-contact-icons .home-contact-icon{width:30px;height:30px;margin:0;filter:none}
+.phase09d-home #contact .home-contact-icons a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media(max-width:1100px){.phase09d-home #contact .contact-layout{gap:28px;grid-template-columns:minmax(0,1fr) minmax(210px,290px)}}
+@media(max-width:800px){
+ .phase09d-home #mirror .needs{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
+ .phase09d-home #mirror .needs a{font-size:16px;min-height:240px;padding:18px 4px}
+ .phase09d-home #mirror .home-need-icon{width:104px;height:104px}
+ .phase09d-home .home-mirror-intro{display:block;margin-block:12px 20px}
+ .phase09d-home #mirror .home-mirror-intro>p{font-size:15px;white-space:normal}
+ .phase09d-home #mirror .home-mirror-intro>p+p{margin-top:8px}
+ .phase09d-home #evidence .home-client-logo{width:160px;height:88px}
+ .phase09d-home #evidence .home-client-logo[data-brand="khanoumi"],.phase09d-home #evidence .home-client-logo[data-brand="nikan-new"]{width:88px;height:88px}
+ .phase09d-home #team .team-grid{gap:20px 18px}
+ .phase09d-home #team .role-art.has-preview-art{height:102px;max-height:102px;width:130px;margin-bottom:6px}
+ .phase09d-home #team .role-card{padding-top:10px}
+ .phase09d-home #team .role-card p{font-size:14px;line-height:1.8}
+ .phase09d-home #contact .contact-layout{grid-template-columns:minmax(0,1fr);gap:24px}
+ .phase09d-home .home-door-stage{width:230px}
+ .phase09d-home .home-contact-scene{max-width:290px}
+}
+@media(prefers-reduced-motion:reduce){.phase09d-home .home-service-link,.phase09d-home .needs a,.phase09d-home .e-case-card,.phase09d-home .role-card,.phase09d-home .home-contact-icons a{transition:none!important;transform:none!important}.phase09d-home .g-steam-layer{display:none!important}}
+
+.phase09d-home .intro-hat-button:hover:not(:disabled) .intro-hat{transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){.phase09d-home .intro-hat-button:hover:not(:disabled) .intro-hat{transform:none}}

@@ -62,7 +62,7 @@ load_manifests() {
   case "$HOST_NAMES" in *"|$LM_REL|"*) fail "Duplicate dependency path: $LM_REL";; esac
   HOST_NAMES=$HOST_NAMES$LM_REL'|'; HOST_COUNT=$((HOST_COUNT + 1))
  done < "$HOST_MANIFEST"
- [ "$HOST_COUNT" -eq 103 ] || fail 'Exactly 103 approved host images are required'
+ [ "$HOST_COUNT" -eq 104 ] || fail 'Exactly 104 approved host images are required'
 }
 validate_web_tree() {
  VW_ROOT=$1
@@ -86,7 +86,7 @@ host_images_readable() {
   [ -f "$TARGET/$HR_REL" ] && [ -r "$TARGET/$HR_REL" ] || fail "Required host image missing or unreadable: $HR_REL"
   HR_COUNT=$((HR_COUNT + 1))
  done < "$HOST_MANIFEST"
- [ "$HR_COUNT" -eq 103 ] || fail 'Host-image preflight count differs from 103'
+ [ "$HR_COUNT" -eq 104 ] || fail 'Host-image preflight count differs from 104'
 }
 host_images_verified() {
  host_images_readable

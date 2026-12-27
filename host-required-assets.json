@@ -515,6 +515,11 @@
       "path": "assets/media/phase09c/needs/06-new-experience.png",
       "sha256": "f023485c20613aec7bac54519bb2ab706ab71159b1f6edfee5bac6d09622dcb6",
       "bytes": 319803
+    },
+    {
+      "path": "assets/media/phase09d/contact/black-hat-door-reference.png",
+      "sha256": "6d757f1529328222deebf6d069f6de7bc92a60150c48fba3e0c6391a468eb031",
+      "bytes": 2260069
     }
   ]
 }

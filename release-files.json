@@ -587,14 +587,14 @@
     },
     {
       "path": "assets/static/phase09c-home.css",
-      "sha256": "b5efab7cb38f36b728f8f294c85685e494f6fae0b78983314ee97baf6864088d",
-      "bytes": 5148,
+      "sha256": "482b7ea8cbe9108225bda3dd5356b4df2bbd0d28506942f4a52317a7aec741d0",
+      "bytes": 13261,
       "mode": "0644"
     },
     {
       "path": "assets/static/phase09c-home.js",
-      "sha256": "2be8b5776104ec76e9298c669df572bbefa48323944b8a6b7ab07e6253c3595f",
-      "bytes": 6955,
+      "sha256": "29cb9e25e3a47ebc7819da3f31bc105ad9455213bdeba0b8d2921eac8aadea0e",
+      "bytes": 8483,
       "mode": "0644"
     },
     {
@@ -971,8 +971,8 @@
     },
     {
       "path": "en/index.html",
-      "sha256": "52f0e09a8a5c63ae94bd9dba83ff3dee3f7f9d08e0df469f3db922070bfbc653",
-      "bytes": 30680,
+      "sha256": "869b37ffd3d719fc8f3451934bdec2a4e58c747eb70c16895455e8888fc5a374",
+      "bytes": 29957,
       "mode": "0644"
     },
     {
@@ -1073,8 +1073,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "943b3fff8e7b76044b9b31770ab6ab23c5df7b5abe5639e4d8874d0649efa667",
-      "bytes": 33941,
+      "sha256": "6b8d39e72eec7708de15aeb664aad27b6acd74dbd2f50de4d7640b66b1d43640",
+      "bytes": 33210,
       "mode": "0644"
     },
     {
