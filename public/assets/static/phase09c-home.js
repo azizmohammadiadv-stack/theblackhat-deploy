@@ -18,7 +18,7 @@ window.BH09CMarks=[{"text": "؟", "style": "--size:76px;--small:56px;--color:var
   const en=root.lang==='en',intro=document.createElement('div');intro.id='bh-intro';intro.className='bh-intro';intro.setAttribute('role','dialog');intro.setAttribute('aria-modal','true');intro.setAttribute('aria-labelledby','bh-intro-prompt');intro.setAttribute('data-no-locale','true');
   intro.innerHTML='<div class="intro-gate"><button class="intro-hat-button" type="button"><img class="intro-hat" src="/assets/media/phase09c/identity/hat-only.png" width="513" height="414" alt="" decoding="async"></button><p class="intro-prompt" id="bh-intro-prompt"></p></div>';
   const button=intro.querySelector('button'),prompt=intro.querySelector('.intro-prompt');
-  button.setAttribute('aria-label',en?'Enter THE BLACK HAT':'ورود به وب‌سایت کلاه‌مشکی');prompt.textContent=en?'Tap the hat.':'روی کلاه ضربه بزنید.';
+  button.setAttribute('aria-label',en?'Enter THE BLACK HAT':'ورود به وب‌سایت کلاه‌مشکی');prompt.innerHTML='<span lang="fa">روی کلاه ضربه بزنید.</span><span lang="en">Tap the hat.</span>';
   const marks=window.BH09CMarks||[];
   for(const item of marks){const mark=document.createElement('span');mark.className='intro-mark';mark.setAttribute('aria-hidden','true');mark.textContent=item.text;mark.style.cssText=item.style.replaceAll('var(--ink)','var(--intro-ink)').replaceAll('var(--sage)','var(--intro-sage)');button.append(mark);}
   const body=document.body,scroll={x:scrollX,y:scrollY},oldStyle=body.getAttribute('style'),previous=[...body.children].map(el=>[el,el.inert]);
@@ -59,5 +59,50 @@ window.BH09CMarks=[{"text": "؟", "style": "--size:76px;--small:56px;--color:var
   const changes=new MutationObserver(sync);changes.observe(document.body,{attributes:true,attributeFilter:['class','data-g-reduced']});
   addEventListener('pagehide',()=>{observer.disconnect();changes.disconnect();group.dataset.homeSteam='stopped'},{once:true});
   sync();
+ });
+})();
+
+/* 09E: homepage-only carousel and character disclosures. */
+(()=>{
+ const words={
+  '13001':{fa:'این‌روزا چی ذهنتون رو خیلی درگیر کرده؟',en:'What’s been on your mind lately?'},
+  '13002':{fa:'یه مسئله دارید؟ یه تصمیم سخت؟ یا فرصتی که ارزش کشف کردن داره؟ شاید هم هنوز دقیقاً نمی‌دونید مسئله چیه، فقط حس می‌کنید یه جای کار درست نیست. لازم نیست برای حرف زدن با ما پاورپوینت آماده کنید یا جواب همه سؤال‌ها رو بدونید. گاهی یه گفت‌وگوی ساده، یه سؤال غیرمنتظره یا حتی یه فنجون قهوه می‌تونه شروع ماجرای جالبی باشه.',en:'A problem to untangle? A difficult decision? An opportunity worth exploring? Perhaps you can’t quite name the problem yet; you just have a feeling that something isn’t right. You don’t need a PowerPoint deck or all the answers to talk to us. Sometimes a simple conversation, an unexpected question, or even a cup of coffee is where an interesting story begins.'},
+  '13003':{fa:'بهتره با عزیز تماس بگیرین',en:'Better Call Aziz'},
+  '13004':{fa:'پورتفولیو',en:'Portfolio'},
+  '13005':{fa:'توقف حرکت',en:'Pause motion'},
+  '13006':{fa:'ادامه حرکت',en:'Resume motion'},
+  '13007':{fa:'پرسش‌های کسب‌وکار؛ برای مرور، به طرفین بکشید',en:'Business questions; swipe to explore'},
+  '13008':{fa:'بستن توضیحات',en:'Close description'}
+ };
+ if(window.BH_COPY)for(const [id,pair] of Object.entries(words)){window.BH_COPY.units[id]=pair;window.BH_COPY.strings[pair.fa]=pair.en;}
+ document.addEventListener('DOMContentLoaded',()=>{
+  if(!document.body.classList.contains('phase09e-home'))return;
+  const en=document.documentElement.lang==='en',reduce=matchMedia('(prefers-reduced-motion: reduce)'),word=id=>words[id][en?'en':'fa'];
+  const viewport=document.querySelector('.home-carousel-viewport'),list=viewport.querySelector('.needs'),toggle=document.querySelector('.home-carousel-toggle'),legacy=document.querySelector('#motion-toggle');
+  const track=document.createElement('div');track.className='home-carousel-track';list.before(track);track.append(list);
+  const clone=list.cloneNode(true);clone.dataset.carouselClone='true';clone.setAttribute('aria-hidden','true');clone.querySelectorAll('a,button').forEach(el=>el.tabIndex=-1);track.append(clone);viewport.classList.add('carousel-ready');
+  let period=0,offset=0,visible=false,hover=false,focus=false,drag=false,userPaused=false,holdUntil=performance.now()+1400,last=0,frame=0,wraps=0;
+  const size=()=>{const narrow=innerWidth<=1100;period=narrow?6*220:viewport.clientWidth;viewport.style.setProperty('--set-width',period+'px');viewport.scrollLeft=0;offset=0;};size();const sizing=new ResizeObserver(size);sizing.observe(viewport);
+  const label=()=>{const paused=userPaused||reduce.matches;toggle.textContent=paused?word('13006'):word('13005');toggle.setAttribute('aria-pressed',String(paused));toggle.disabled=reduce.matches;};label();
+  const paused=()=>userPaused||reduce.matches||document.hidden||document.body.classList.contains('motion-off')||hover||focus||drag||!visible||performance.now()<holdUntil;
+  const tick=time=>{const dt=last?Math.min(time-last,48):0;last=time;if(!paused()&&period){offset+=dt*.024;if(offset>=period){offset-=period;wraps++;}viewport.scrollLeft=offset;viewport.dataset.carouselState='running';}else{offset=viewport.scrollLeft;viewport.dataset.carouselState='paused';}viewport.dataset.carouselWraps=String(wraps);frame=requestAnimationFrame(tick);};frame=requestAnimationFrame(tick);
+  const visibility=new IntersectionObserver(rows=>{visible=rows[0].isIntersecting},{threshold:0});visibility.observe(viewport);
+  toggle.addEventListener('click',()=>{userPaused=!userPaused;if(legacy&&!legacy.disabled)legacy.click();label();});reduce.addEventListener('change',()=>{label();last=0;});
+  viewport.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hover=true;});viewport.addEventListener('pointerleave',()=>{hover=false;});
+  viewport.addEventListener('focusin',()=>focus=true);viewport.addEventListener('focusout',()=>{focus=viewport.contains(document.activeElement);});
+  let startX=0,startScroll=0,moved=false,mouse=false;
+  viewport.addEventListener('pointerdown',e=>{drag=true;startX=e.clientX;startScroll=viewport.scrollLeft;moved=false;mouse=e.pointerType==='mouse';});
+  viewport.addEventListener('pointermove',e=>{if(!drag||!mouse)return;const distance=e.clientX-startX;if(Math.abs(distance)>7){moved=true;e.preventDefault();viewport.scrollLeft=Math.max(0,startScroll-distance);}});
+  const end=()=>{if(drag){drag=false;holdUntil=performance.now()+1800;}};addEventListener('pointerup',end);addEventListener('pointercancel',end);
+  viewport.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false;}},true);
+  viewport.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();viewport.scrollLeft+=e.key==='ArrowRight'?220:-220;holdUntil=performance.now()+1800;}});
+  let active=null,anchor=null,closeTimer;
+  const position=()=>{if(!active||!anchor)return;const a=anchor.getBoundingClientRect(),p=active.getBoundingClientRect(),margin=12;let x=a.left+a.width/2-p.width/2,y=a.bottom+8;if(y+p.height>innerHeight-margin&&a.top>p.height+margin)y=a.top-p.height-8;x=Math.max(margin,Math.min(x,innerWidth-p.width-margin));y=Math.max(margin,Math.min(y,innerHeight-p.height-margin));active.style.left=x+'px';active.style.top=y+'px';};
+  const close=restore=>{clearTimeout(closeTimer);if(!active)return;active.hidden=true;anchor.setAttribute('aria-expanded','false');const old=anchor;active=anchor=null;if(restore)old.focus({preventScroll:true});};
+  const open=(button,popup)=>{clearTimeout(closeTimer);if(active!==popup)close(false);anchor=button;active=popup;popup.hidden=false;button.setAttribute('aria-expanded','true');position();};
+  const leave=()=>{clearTimeout(closeTimer);closeTimer=setTimeout(()=>{if(active&&!active.matches(':hover')&&!anchor.matches(':hover')&&!active.contains(document.activeElement)&&document.activeElement!==anchor)close(false);},180);};
+  document.querySelectorAll('.role-info-trigger').forEach(button=>{const popup=document.getElementById(button.getAttribute('aria-controls'));button.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')open(button,popup);});button.addEventListener('pointerleave',leave);button.addEventListener('focus',()=>{if(button.matches(':focus-visible'))open(button,popup);});button.addEventListener('click',()=>open(button,popup));button.addEventListener('blur',leave);popup.addEventListener('pointerenter',()=>clearTimeout(closeTimer));popup.addEventListener('pointerleave',leave);popup.addEventListener('focusout',leave);popup.querySelector('.role-popover-close').addEventListener('click',()=>close(true));});
+  document.addEventListener('pointerdown',e=>{if(active&&!active.contains(e.target)&&!anchor.contains(e.target))close(false);});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&active){e.preventDefault();e.stopImmediatePropagation();close(true);}},true);addEventListener('resize',position);addEventListener('scroll',position,{passive:true});
+  addEventListener('pagehide',()=>{cancelAnimationFrame(frame);visibility.disconnect();sizing.disconnect();clearTimeout(closeTimer);},{once:true});
  });
 })();

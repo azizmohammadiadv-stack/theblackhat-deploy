@@ -7,7 +7,7 @@ Source snapshot: `4bc01735d62a6456bf520c0c8ba8916f19192f44`. No mother-repositor
 
 The website is static. Deployment uses `/bin/sh` and standard Linux/cPanel tools: sha256sum, cp, mkdir, chmod, stat, mv, mktemp, find, dirname, sort, cmp and rm (only for cleanup of newly-created temporary uploads). There is **no Python or Node dependency on the host**, including Build.
 
-`public/` is the approved 195-file static snapshot. `release-files.json` and `release-files.sha256` describe the same byte-preserved allowlist. `host-required-assets.json` and its SHA-256 counterpart describe 104 required host-only images. None of their bytes is bundled or written by these tools. Existing fonts and unknown host files remain untouched.
+`public/` is the approved 195-file static snapshot. `release-files.json` and `release-files.sha256` describe the same byte-preserved allowlist. `host-required-assets.json` and its SHA-256 counterpart describe 110 required host-only images. None of their bytes is bundled or written by these tools. Existing fonts and unknown host files remain untouched.
 
 ## Build and dry-run
 
@@ -16,7 +16,7 @@ The website is static. Deployment uses `/bin/sh` and standard Linux/cPanel tools
 /bin/sh tools/deploy.sh --target /home/azizmohammadii/public_html/theblackhat.ir/
 ```
 
-Dry-run is the default. The script performs a complete 104-image existence/readability/no-symlink/checksum preflight before any target writes; a missing, unreadable or different image blocks the transfer. Immediately before each target-file mutation and before each atomic replacement it rechecks the existence and readability of all 104 images. Build/source checksums, target location and destination directory prerequisites must also pass.
+Dry-run is the default. The script performs a complete 110-image existence/readability/no-symlink/checksum preflight before any target writes; a missing, unreadable or different image blocks the transfer. Immediately before each target-file mutation and before each atomic replacement it rechecks the existence and readability of all 110 images. Build/source checksums, target location and destination directory prerequisites must also pass.
 
 No image is fetched, reconstructed or automatically republished to resolve a missing prerequisite. This checkout is intentionally **not an empty-host installation**. Provision approved host-only dependencies privately, with the owner's explicit permission, before a real deployment.
 
@@ -30,6 +30,6 @@ Writes are atomic per file, not a transaction across the entire release. A faile
 
 Official cPanel workflow reference: https://docs.cpanel.net/knowledge-base/web-services/guide-to-git-set-up-deployment/
 
-## Phase 09D — approved release
+## Phase 09E — approved Git synchronization
 
-The author approved committing and deploying the reviewed homepage refinements. The additional door image remains in the private review/asset-transfer area; its bytes are not in this checkout. The 103 existing image prerequisites remain intact, with one additional door prerequisite (104 total). The additional door dependency must be provisioned through the approved private host-asset transfer before applying this release. Four logo background-removal derivatives remain pending an approved identity-preserving edit method.
+The author approved committing and pushing the reviewed homepage refinement. Website deployment requires separate approval. The 104 existing image prerequisites remain unchanged; six author-approved deterministic transparent-PNG logo derivatives are additional private host-only dependencies (110 total). The Khanoumi lettering uses the original brand pink as explicitly requested. No image bytes are included in the repository. Provision any approved new dependencies through the private asset-transfer path before deployment. Do not invoke cPanel Deploy HEAD Commit until the author separately approves deployment and the private image prerequisites have been installed.
