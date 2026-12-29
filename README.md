@@ -7,7 +7,7 @@ Source snapshot: `4bc01735d62a6456bf520c0c8ba8916f19192f44`. No mother-repositor
 
 The website is static. Deployment uses `/bin/sh` and standard Linux/cPanel tools: sha256sum, cp, mkdir, chmod, stat, mv, mktemp, find, dirname, sort, cmp and rm (only for cleanup of newly-created temporary uploads). There is **no Python or Node dependency on the host**, including Build.
 
-`public/` is the approved 195-file static snapshot. `release-files.json` and `release-files.sha256` describe the same byte-preserved allowlist. `host-required-assets.json` and its SHA-256 counterpart describe 110 required host-only images. None of their bytes is bundled or written by these tools. Existing fonts and unknown host files remain untouched.
+`public/` is the approved 195-file static snapshot. `release-files.json` and `release-files.sha256` describe the same byte-preserved allowlist. `host-required-assets.json` and its SHA-256 counterpart describe 111 required host-only images. None of their bytes is bundled or written by these tools. Existing fonts and unknown host files remain untouched.
 
 ## Build and dry-run
 
@@ -16,7 +16,7 @@ The website is static. Deployment uses `/bin/sh` and standard Linux/cPanel tools
 /bin/sh tools/deploy.sh --target /home/azizmohammadii/public_html/theblackhat.ir/
 ```
 
-Dry-run is the default. The script performs a complete 110-image existence/readability/no-symlink/checksum preflight before any target writes; a missing, unreadable or different image blocks the transfer. Immediately before each target-file mutation and before each atomic replacement it rechecks the existence and readability of all 110 images. Build/source checksums, target location and destination directory prerequisites must also pass.
+Dry-run is the default. The script performs a complete 111-image existence/readability/no-symlink/checksum preflight before any target writes; a missing, unreadable or different image blocks the transfer. Immediately before each target-file mutation and before each atomic replacement it rechecks the existence and readability of all 111 images. Build/source checksums, target location and destination directory prerequisites must also pass.
 
 No image is fetched, reconstructed or automatically republished to resolve a missing prerequisite. This checkout is intentionally **not an empty-host installation**. Provision approved host-only dependencies privately, with the owner's explicit permission, before a real deployment.
 
@@ -37,3 +37,15 @@ The author approved committing and pushing the reviewed homepage refinement. Web
 ## Phase 09F — approved Git synchronization
 
 The author approved committing and pushing the homepage hero and question carousel refinements, including removal of the hero focus frame, based on Phase 09E. No source artwork or host-only image dependency changed. All 110 image prerequisites and deployment guards remain intact. No image-transfer package is needed for 09F. The author will perform deployment separately; no deployment is performed by this Git synchronization.
+
+## Phase 09G — author-approved final freeze
+
+The author approved the homepage design, including the shared bilingual header, service titles/layout, independent SVG case dossiers, original character popovers, and full-height rear-view contact artwork. The 09F hero/carousel, spacing, cup colour and steam are preserved. No new design changes were made during final QA.
+
+This approved code snapshot is frozen on `phase09g-final` in the private repository `azizmohammadiadv-stack/theblackhat`. The original private `main` history is retained; the public `theblackhat-deploy` remote and hosting are not updated by this operation. Publication synchronization and actual cPanel deployment require separate author approval.
+
+Final local validation: 96 HTML routes at 1440/768/390/320 pixels (384 combinations), 74 interaction checks, 111 host-image hashes, 70 JavaScript syntax checks, 3 shell syntax checks, and 306 loopback HTTP file/hash checks. Static internal references, locale metadata, sitemap, mobile navigation, accessibility motion preferences, intro, carousel, portrait popovers, local confession game, evidence filters, story selection, cinema shelf and workshop disclosures passed. Four external URLs could not be live-verified from this environment and remain a manual release check. Physical devices, Safari/Firefox, screen readers and real host Apache are not claimed as tested.
+
+Only `assets/media/phase09g/contact/back-view.png` is a new image dependency. Its original PNG bytes remain outside Git and are supplied in the private `BLACK_HAT_PHASE09G_HOST_ASSETS.zip`. All 110 previous image dependency rows are unchanged. The exact host-image guards now require 111 files; no security check was removed or weakened. The host configuration and `.cpanel.yml` are unchanged. Existing 0750/0755 directories must remain unchanged, new directories use 0755, and released files use 0644. The content deploy tool does not copy image bytes or overwrite host authentication files.
+
+The public-content fingerprint and validation counts are recorded in `release-files.json` under `phase09g_freeze`. Detailed reports, screenshots, image bytes, private installation notes and the post-push commit receipt are retained outside this repository. No actual deployment is part of this freeze.

@@ -550,6 +550,11 @@
       "path": "assets/media/phase09e/brands/samf-kids.png",
       "sha256": "9faddc84738797b5d11f8b001a0dfa8e32771ac6fea7704daa30c6271e13f663",
       "bytes": 33733
+    },
+    {
+      "path": "assets/media/phase09g/contact/back-view.png",
+      "sha256": "10fdbafd512ea86a8669ee99b335055e5fbbbf25f1d217cdbe463a18bc3c242f",
+      "bytes": 598194
     }
   ]
 }

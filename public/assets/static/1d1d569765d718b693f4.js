@@ -90,7 +90,7 @@
  }
  function controls(){
   approved09cHeader();
-  document.querySelectorAll('.e-language').forEach(a=>{const label=lang==='en'?'فارسی':'EN',href=(lang==='en'?'/':'/en/')+(pageName()==='index.html'?'':pageName())+location.search+location.hash,aria=lang==='en'?'Switch language to Persian':'تغییر زبان به انگلیسی';if(a.textContent!==label)a.textContent=label;if(a.getAttribute('href')!==href)a.setAttribute('href',href);a.hreflang=lang==='en'?'fa':'en';if(a.getAttribute('aria-label')!==aria)a.setAttribute('aria-label',aria)});
+  document.querySelectorAll('.e-language').forEach(a=>{const label=lang==='en'?'FA':'EN',href=(lang==='en'?'/':'/en/')+(pageName()==='index.html'?'':pageName())+location.search+location.hash,aria=lang==='en'?'Switch language to Persian':'تغییر زبان به انگلیسی';if(a.textContent!==label)a.textContent=label;if(a.getAttribute('href')!==href)a.setAttribute('href',href);a.hreflang=lang==='en'?'fa':'en';if(a.getAttribute('aria-label')!==aria)a.setAttribute('aria-label',aria)});
   // The added label belongs to the translation, not to the witness’s quotation.
   document.querySelectorAll('[data-en-only]').forEach(x=>x.hidden=lang!=='en');
   document.querySelectorAll('.e-carousel-controls button').forEach(b=>{const prev=b===b.parentElement.firstElementChild,label=lang==='en'?(prev?'←':'→'):(prev?'→':'←');if(b.textContent!==label)b.textContent=label});

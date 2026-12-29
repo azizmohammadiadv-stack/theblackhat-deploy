@@ -62,7 +62,7 @@ while read -r P_HASH P_REL P_EXTRA || [ -n "${P_HASH}${P_REL}${P_EXTRA}" ]; do
   P_PARENT=$(dirname "$P_PARENT")
  done
 done < "$WEB_MANIFEST"
-printf 'PREFLIGHT_PASS required_images=110 existence=PASS readability=PASS checksums=PASS\n'
+printf 'PREFLIGHT_PASS required_images=111 existence=PASS readability=PASS checksums=PASS\n'
 ADD=0; REPLACE=0; UNCHANGED=0
 cleanup_temp() { if [ -n "$TEMP_FILE" ] && [ -f "$TEMP_FILE" ]; then rm -f "$TEMP_FILE"; fi; }
 trap cleanup_temp 0
@@ -94,7 +94,7 @@ while read -r SEND_HASH SEND_REL SEND_EXTRA || [ -n "${SEND_HASH}${SEND_REL}${SE
  else ACTION=REPLACE; REPLACE=$((REPLACE + 1)); fi
  printf '%s\t%s\n' "$ACTION" "$SEND_REL"
  if [ "$APPLY" = true ]; then
-  # Every file (including permission-only normalization) gets a fresh 110-image gate.
+  # Every file (including permission-only normalization) gets a fresh 111-image gate.
   host_images_readable
   no_symlinks "$TARGET" "$SEND_REL"
   DEST_PARENT=$(dirname "$DEST")
