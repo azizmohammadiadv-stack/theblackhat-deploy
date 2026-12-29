@@ -83,11 +83,11 @@ window.BH09CMarks=[{"text": "؟", "style": "--size:76px;--small:56px;--color:var
   const clone=list.cloneNode(true);clone.dataset.carouselClone='true';clone.setAttribute('aria-hidden','true');clone.querySelectorAll('a,button').forEach(el=>el.tabIndex=-1);track.append(clone);viewport.classList.add('carousel-ready');
   let period=0,offset=0,visible=false,hover=false,focus=false,drag=false,userPaused=false,holdUntil=performance.now()+1400,last=0,frame=0,wraps=0;
   const size=()=>{const narrow=innerWidth<=1100;period=narrow?6*220:viewport.clientWidth;viewport.style.setProperty('--set-width',period+'px');viewport.scrollLeft=0;offset=0;};size();const sizing=new ResizeObserver(size);sizing.observe(viewport);
-  const label=()=>{const paused=userPaused||reduce.matches;toggle.textContent=paused?word('13006'):word('13005');toggle.setAttribute('aria-pressed',String(paused));toggle.disabled=reduce.matches;};label();
+  const label=()=>{if(!toggle)return;const paused=userPaused||reduce.matches;toggle.textContent=paused?word('13006'):word('13005');toggle.setAttribute('aria-pressed',String(paused));toggle.disabled=reduce.matches;};label();
   const paused=()=>userPaused||reduce.matches||document.hidden||document.body.classList.contains('motion-off')||hover||focus||drag||!visible||performance.now()<holdUntil;
   const tick=time=>{const dt=last?Math.min(time-last,48):0;last=time;if(!paused()&&period){offset+=dt*.024;if(offset>=period){offset-=period;wraps++;}viewport.scrollLeft=offset;viewport.dataset.carouselState='running';}else{offset=viewport.scrollLeft;viewport.dataset.carouselState='paused';}viewport.dataset.carouselWraps=String(wraps);frame=requestAnimationFrame(tick);};frame=requestAnimationFrame(tick);
   const visibility=new IntersectionObserver(rows=>{visible=rows[0].isIntersecting},{threshold:0});visibility.observe(viewport);
-  toggle.addEventListener('click',()=>{userPaused=!userPaused;if(legacy&&!legacy.disabled)legacy.click();label();});reduce.addEventListener('change',()=>{label();last=0;});
+  toggle?.addEventListener('click',()=>{userPaused=!userPaused;if(legacy&&!legacy.disabled)legacy.click();label();});reduce.addEventListener('change',()=>{label();last=0;});
   viewport.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hover=true;});viewport.addEventListener('pointerleave',()=>{hover=false;});
   viewport.addEventListener('focusin',()=>focus=true);viewport.addEventListener('focusout',()=>{focus=viewport.contains(document.activeElement);});
   let startX=0,startScroll=0,moved=false,mouse=false;

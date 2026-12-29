@@ -33,3 +33,7 @@ Official cPanel workflow reference: https://docs.cpanel.net/knowledge-base/web-s
 ## Phase 09E — approved Git synchronization
 
 The author approved committing and pushing the reviewed homepage refinement. Website deployment requires separate approval. The 104 existing image prerequisites remain unchanged; six author-approved deterministic transparent-PNG logo derivatives are additional private host-only dependencies (110 total). The Khanoumi lettering uses the original brand pink as explicitly requested. No image bytes are included in the repository. Provision any approved new dependencies through the private asset-transfer path before deployment. Do not invoke cPanel Deploy HEAD Commit until the author separately approves deployment and the private image prerequisites have been installed.
+
+## Phase 09F — approved Git synchronization
+
+The author approved committing and pushing the homepage hero and question carousel refinements, including removal of the hero focus frame, based on Phase 09E. No source artwork or host-only image dependency changed. All 110 image prerequisites and deployment guards remain intact. No image-transfer package is needed for 09F. The author will perform deployment separately; no deployment is performed by this Git synchronization.
