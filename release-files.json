@@ -1,7 +1,7 @@
 {
   "source_commit": "4bc01735d62a6456bf520c0c8ba8916f19192f44",
   "domain": "https://theblackhat.ir",
-  "type": "Author-approved Phase 09G frozen static code; private Git snapshot, not deployed",
+  "type": "Local Phase 09G final micro polish review; awaiting author approval, not committed or deployed",
   "files": [
     {
       "path": "404.html",
@@ -587,8 +587,8 @@
     },
     {
       "path": "assets/static/phase09c-home.css",
-      "sha256": "4018ba3e54f4775098910fb9445752cb265dc49f1e7a2c0d20f78b53e7a10667",
-      "bytes": 37674,
+      "sha256": "09bf0c33eca1152907ddd66f193e51452864c6691ea47620f031380e532f2545",
+      "bytes": 38650,
       "mode": "0644"
     },
     {
@@ -971,8 +971,8 @@
     },
     {
       "path": "en/index.html",
-      "sha256": "97814b1539f8ae6cf5664baf270798afff35ceeee9a9b5648f2bec7afb78627a",
-      "bytes": 183226,
+      "sha256": "59301bb63aa14960c6802617b5b895ae062db09fbf7e4514b347841f7c501358",
+      "bytes": 183111,
       "mode": "0644"
     },
     {
@@ -1073,8 +1073,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "94a8993d96d14de58fa9a8ea3ee1cb14134fe0bee7ebf898ee84bf5527c01611",
-      "bytes": 186259,
+      "sha256": "7fbd1de4205f8272bddf3448298e084e7b49c14007a79046cd2ababb91f4fd60",
+      "bytes": 186137,
       "mode": "0644"
     },
     {
@@ -1177,7 +1177,7 @@
   "phase09g_freeze": {
     "phase": "09G_FINAL_FREEZE",
     "status": "AUTHOR_APPROVED",
-    "validated_utc": "2026-12-29T15:20:55.324870+00:00",
+    "validated_utc": "2026-12-29T07:20:55.32487-08:00",
     "git_base_commit": "e09e5a42ad8c267c11459bfc19b2544547e8dcc1",
     "repository": "azizmohammadiadv-stack/theblackhat",
     "branch": "phase09g-final",
@@ -1192,5 +1192,16 @@
     "deploy_authorized": false,
     "external_live_reachability": "UNVERIFIED_NETWORK_LIMITATION",
     "apache_host_test": "NOT_RUN"
+  },
+  "phase09g_micro_polish_review": {
+    "status": "APPROVED_FOR_FIRST_AUTOMATED_RELEASE",
+    "approved_baseline_commit": "26a5dfdcbbf3eff005bc7d105b6dec31c4de77bb",
+    "original_freeze_block": "Preserved approved-baseline provenance; Micro Polish separately approved by author",
+    "folder_artwork_linear_scale": 0.75,
+    "hero_contact_action": "REMOVED_FA_EN",
+    "separator_heading_gap_delta_px": 24,
+    "review_content_manifest_sha256": "176c1f044721116bd80709cedebde180dc74933eac2e8f724eacddbb65b66ac5",
+    "new_images": 0,
+    "commit_push_deploy_authorized": true
   }
 }

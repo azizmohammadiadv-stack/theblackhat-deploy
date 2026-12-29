@@ -1,0 +1,54 @@
+name: Black Hat validated production release
+on:
+  push:
+    branches: [main, 'ci/**']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: blackhat-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Validate the public-only release and Build
+        run: python3 tools/automation/validate.py
+      - name: Test backup, failures, permissions and rollback on isolated Linux fixtures
+        run: python3 tools/automation/test_transaction.py
+  ready:
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'azizmohammadiadv-stack/theblackhat-deploy'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Publish immutable main validation marker
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/automation/ci_ready.py
+  verify-production:
+    needs: ready
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'azizmohammadiadv-stack/theblackhat-deploy'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Verify the real domain, not merely CI status
+        run: python3 tools/automation/verify_live.py

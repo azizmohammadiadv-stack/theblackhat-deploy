@@ -40,3 +40,13 @@
 /build/
 /local/
 /review/
+
+# Narrowly reviewed Phase 09H CI and trusted host agent
+!/.github/
+!/.github/workflows/
+!/.github/workflows/blackhat-ci.yml
+!/tools/automation/
+!/tools/automation/ci_ready.py
+!/tools/automation/validate.py
+!/tools/automation/verify_live.py
+!/tools/automation/test_transaction.py

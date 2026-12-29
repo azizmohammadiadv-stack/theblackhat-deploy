@@ -352,3 +352,14 @@ html[lang=en] .phase09e-home #mirror .needs{direction:ltr}
 .phase09g-home #evidence.case-art-correction .case-dossier{width:82%;margin-inline:auto}
 .phase09g-home #evidence.case-art-correction>.e-case-grid{row-gap:28px}
 @media(max-width:1000px){.phase09g-home #evidence.case-art-correction>.e-case-grid{row-gap:26px}}
+
+/* 09G micro polish: only hero CTA removal layout, separator spacing and case scale. */
+.phase09g-home #evidence.case-art-correction>.e-case-grid{width:90%;margin-inline:auto;column-gap:55.8px;row-gap:18px}
+.phase09g-home #evidence.case-art-correction .case-dossier{width:68.3333333333%}
+.phase09g-home #evidence.case-art-correction .e-case-card{gap:7px}
+.phase09g-home #evidence.case-art-correction .e-case-card h3,.phase09g-home #evidence.case-art-correction .e-case-card>p{text-align:center}
+.phase09g-home #evidence.case-art-correction>.home-evidence-actions{width:90%;margin-inline:auto}
+@media(max-width:1000px){.phase09g-home #evidence.case-art-correction>.e-case-grid{column-gap:21.6px;row-gap:18px}}
+@media(min-width:1101px){.phase09g-home #mirror{height:calc(var(--first-view)*.30 + 24px);padding-top:36px}}
+@media(min-width:1101px) and (max-height:800px){.phase09g-home #mirror{padding-top:30px}}
+@media(max-width:1100px){.phase09g-home #mirror{padding-top:42px}}
