@@ -587,8 +587,8 @@
     },
     {
       "path": "assets/static/phase09c-home.css",
-      "sha256": "05cbe48604c59fe29aa11f52d8736395cba3314d898864cb72476780e625bdaa",
-      "bytes": 41584,
+      "sha256": "8b6c0991aed021f747bf48bd697b1f67d25823567ad1338206af1f3c05d4b071",
+      "bytes": 42311,
       "mode": "0644"
     },
     {
@@ -1220,5 +1220,16 @@
     "scope": "Approved bilingual homepage including responsive first view and paragraph justification",
     "no_further_design_changes": true,
     "next_phase": "10B only after an explicit author instruction"
+  },
+  "mobile_characters_review": {
+    "status": "AUTHOR_APPROVED_FOR_MAIN_PUSH",
+    "baseline": "c7103fac71dd4cd60adf7e72d787d2cd3a389d9e",
+    "scope": "Homepage team only, viewport width <=600px",
+    "art_scale": 0.5,
+    "touch_target_px": 44,
+    "new_images": 0,
+    "author_authorized_local_exception_to_freeze": true,
+    "commit_push_deploy_authorized": true,
+    "preserve_homepage_freeze_outside_this_amendment": true
   }
 }

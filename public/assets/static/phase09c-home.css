@@ -411,3 +411,15 @@ html[lang=en] .phase09e-home #mirror .needs{direction:ltr}
  .phase09g-home #home .hero-copy>p:not(.name):not(.profession),
  .phase09g-home #about .home-about-copy>p{text-align:start;text-align-last:auto}
 }
+
+/* Author-requested mobile-only exception to the c7103fa homepage freeze. */
+@media(max-width:600px){
+ .phase09g-home #team{padding-block:12px}
+ .phase09g-home #team .section-heading>h2{line-height:1.3}
+ .phase09g-home #team .section-heading>p{margin:4px 0 4px;line-height:1.65}
+ .phase09g-home #team .team-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:4px;column-gap:18px}
+ .phase09g-home #team .role-card{gap:0;padding:0}
+ .phase09g-home #team .role-info-trigger{width:44px;height:44px;min-height:44px;font-size:18px}
+ .phase09g-home #team .role-art.has-preview-art{width:50%;height:77.5px;max-height:77.5px;margin:0 auto}
+ .phase09g-home #team .role-portrait-link h3{font-size:16px;line-height:1.4;margin:0}
+}
