@@ -587,8 +587,8 @@
     },
     {
       "path": "assets/static/phase09c-home.css",
-      "sha256": "09bf0c33eca1152907ddd66f193e51452864c6691ea47620f031380e532f2545",
-      "bytes": 38650,
+      "sha256": "05cbe48604c59fe29aa11f52d8736395cba3314d898864cb72476780e625bdaa",
+      "bytes": 41584,
       "mode": "0644"
     },
     {
@@ -1203,5 +1203,22 @@
     "review_content_manifest_sha256": "176c1f044721116bd80709cedebde180dc74933eac2e8f724eacddbb65b66ac5",
     "new_images": 0,
     "commit_push_deploy_authorized": true
+  },
+  "responsive_first_view_review": {
+    "status": "AUTHOR_APPROVED_FOR_AUTOMATED_PUBLICATION",
+    "baseline_commit": "e6e4bce0f2eadc2d258676c09d8f8b1af78b5d46",
+    "changed_payload": [
+      "assets/static/phase09c-home.css"
+    ],
+    "new_images": 0,
+    "commit_push_deploy_authorized": true
+  },
+  "homepage_design_freeze": {
+    "author_approved": true,
+    "effective_when": "Successful Phase09H automatic publication and verification of this payload",
+    "payload_manifest_sha256": "7cc9b51517d9d37523cc67b66fad22c2ca05e8b6aaa62365be275b98247bd178",
+    "scope": "Approved bilingual homepage including responsive first view and paragraph justification",
+    "no_further_design_changes": true,
+    "next_phase": "10B only after an explicit author instruction"
   }
 }

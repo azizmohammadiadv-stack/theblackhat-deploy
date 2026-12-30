@@ -363,3 +363,51 @@ html[lang=en] .phase09e-home #mirror .needs{direction:ltr}
 @media(min-width:1101px){.phase09g-home #mirror{height:calc(var(--first-view)*.30 + 24px);padding-top:36px}}
 @media(min-width:1101px) and (max-height:800px){.phase09g-home #mirror{padding-top:30px}}
 @media(max-width:1100px){.phase09g-home #mirror{padding-top:42px}}
+
+/* First-view review: homepage sizing only; original art, header and motion preserved. */
+.phase09g-home #home .hero-copy>p:not(.name):not(.profession),
+.phase09g-home #about .home-about-copy>p{
+ text-align:justify;text-align-last:start;text-justify:inter-word;word-spacing:normal;letter-spacing:normal;hyphens:manual;
+}
+@media(min-width:1101px){
+ .phase09g-home #home{height:auto;min-height:0;padding:12px 0;--fv-art-height:clamp(240px,calc((100svh - 94px)*.56 - 24px),540px)}
+ .phase09g-home #home>.wrap{height:auto}
+ .phase09g-home #home .hero-layout{height:auto;min-height:var(--fv-art-height);align-items:center}
+ .phase09g-home #home .g-steam-group{height:var(--fv-art-height)}
+ .phase09g-home #home .hero-art.has-preview-art{height:100%;width:100%;max-height:none}
+ .phase09g-home #home .hero-copy>.name{font-size:clamp(15.3px,1.17vw,21.6px);margin-bottom:6px}
+ .phase09g-home #home .profession{font-size:clamp(12.6px,.945vw,17.1px);margin-bottom:14px!important}
+ .phase09g-home #home h1{font-size:clamp(37.4px,3.23vw,62.9px);margin-bottom:16px}
+ .phase09g-home #home .hero-copy>p:not(.name):not(.profession){font-size:clamp(14.72px,1.15vw,21.16px);line-height:1.8}
+ .phase09g-home #mirror{--fv-old-title:clamp(24px,2vw,38px);--fv-old-icon:clamp(64px,5vw,94px)}
+ .phase09g-home #mirror h2{font-size:clamp(20.4px,1.7vw,32.3px);line-height:calc(var(--fv-old-title)*1.4)}
+ .phase09g-home #mirror .home-need-icon{width:calc(var(--fv-old-icon)*.9);height:calc(var(--fv-old-icon)*.9);margin-bottom:calc(var(--fv-old-icon)*.1)}
+}
+@media(min-width:1101px) and (max-height:800px){
+ .phase09g-home #mirror{--fv-old-icon:64px}
+}
+@media(max-width:1100px){
+ .phase09g-home #home{padding:18px 0 16px}
+ .phase09g-home #home .hero-layout{gap:20px}
+ .phase09g-home #home .g-steam-group{width:80%;max-width:448px}
+ .phase09g-home #home .name{font-size:16.2px}
+ .phase09g-home #home .profession{font-size:12.6px}
+ .phase09g-home #home h1{font-size:clamp(30.6px,5.695vw,47.6px)}
+ .phase09g-home #home .hero-copy>p:not(.name):not(.profession){font-size:15.2px;line-height:1.9}
+ .phase09g-home #mirror h2{font-size:20.4px;line-height:38.4px}
+ .phase09g-home #mirror .home-need-icon{width:93.6px;height:93.6px;margin-bottom:10.4px}
+}
+/* Landscape laptops need a two-column hero; low-height screens retain natural scroll. */
+@media(min-width:1001px) and (max-width:1100px){
+ .phase09g-home #home .hero-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center}
+ .phase09g-home #home .g-steam-group{order:0;width:100%;max-width:100%;height:auto}
+ .phase09g-home #home h1{font-size:47.6px}
+}
+@media(max-width:800px){
+ .phase09g-home #home .g-steam-group{max-width:264px}
+ .phase09g-home #home .hero-art.has-preview-art{max-width:none}
+}
+@media(max-width:600px){
+ .phase09g-home #home .hero-copy>p:not(.name):not(.profession),
+ .phase09g-home #about .home-about-copy>p{text-align:start;text-align-last:auto}
+}
