@@ -7,8 +7,8 @@ ROOT=Path(__file__).resolve().parents[2]
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
  rows=json.loads((ROOT/'release-files.json').read_text('utf-8'))['files'];assets=json.loads((ROOT/'host-required-assets.json').read_text('utf-8'))['files']
- assert len(rows)==195 and len(assets)==111
- names={r['path'] for r in rows};media={r['path'] for r in assets};assert len(names)==195 and len(media)==111
+ assert len(rows)==196 and len(assets)==116
+ names={r['path'] for r in rows};media={r['path'] for r in assets};assert len(names)==196 and len(media)==116
  assert {p.relative_to(ROOT/'public').as_posix() for p in (ROOT/'public').rglob('*') if p.is_file()}==names
  for r in rows:assert sha(ROOT/'public'/r['path'])==r['sha256']
  for name in ['release-files','host-required-assets']:
@@ -41,5 +41,5 @@ def main():
   if '.git' in p.parts or any(x in p.parts for x in ['build','local','review','__pycache__']):continue
   if p.is_file():assert p.suffix.lower() not in ['.png','.jpg','.jpeg','.webp','.svg','.ttf','.otf','.woff','.woff2','.zip','.pem','.key'] and p.name not in ['.htaccess','.env','.htpasswd','php.ini','.user.ini'],p
  subprocess.run(['/bin/sh','tools/build.sh'],cwd=ROOT,check=True)
- print(json.dumps({'status':'CI_VALIDATE_PASS','pages':96,'references':refs,'payload_files':195,'host_only_assets':111}))
+ print(json.dumps({'status':'CI_VALIDATE_PASS','pages':96,'references':refs,'payload_files':196,'host_only_assets':116}))
 if __name__=='__main__':main()

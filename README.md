@@ -67,3 +67,6 @@ Emergency stop: remove the private `ENABLED` marker or disable only this Cron en
 CI validation uses Python 3 and Node on GitHub Ubuntu runners only. The hosting runtime still needs only POSIX Shell, Git, curl with valid TLS, tar, GNU checksum/stat and standard Linux tools. Action dependencies are pinned to full commit IDs. No deployment occurs from `ci/**` test branches.
 
 References: [cPanel Cron support](https://docs.cpanel.net/knowledge-base/web-services/guide-to-git-set-up-deployment-cron-jobs/), [GitHub least privilege and action pinning](https://docs.github.com/en/actions/reference/security/secure-use).
+
+## Dana candidate — technical validation only
+This non-production branch adds one central Persian stylesheet (196 payload files) and five exact host-only font prerequisite paths (111 existing images + 5 private fonts). Font bytes are never present in Git. Owner states prior purchase; domain licence coverage is owner-managed, unverified, and is not certified by CI. Main and the live site remain unchanged. Trusted host controls require an independently-installed compatibility update accepting only the old 195/111/0-font or new 196/116/5-font contract. No candidate code can update the installed host agent automatically.

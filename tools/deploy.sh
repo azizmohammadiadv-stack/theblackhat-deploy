@@ -62,7 +62,7 @@ while read -r P_HASH P_REL P_EXTRA || [ -n "${P_HASH}${P_REL}${P_EXTRA}" ]; do
   P_PARENT=$(dirname "$P_PARENT")
  done
 done < "$WEB_MANIFEST"
-printf 'PREFLIGHT_PASS required_images=111 existence=PASS readability=PASS checksums=PASS\n'
+printf 'PREFLIGHT_PASS required_images=116 existence=PASS readability=PASS checksums=PASS\n'
 ADD=0; REPLACE=0; UNCHANGED=0
 cleanup_temp() { if [ -n "$TEMP_FILE" ] && [ -f "$TEMP_FILE" ]; then rm -f "$TEMP_FILE"; fi; }
 trap cleanup_temp 0
@@ -94,7 +94,7 @@ while read -r SEND_HASH SEND_REL SEND_EXTRA || [ -n "${SEND_HASH}${SEND_REL}${SE
  else ACTION=REPLACE; REPLACE=$((REPLACE + 1)); fi
  printf '%s\t%s\n' "$ACTION" "$SEND_REL"
  if [ "$APPLY" = true ]; then
-  # Every file (including permission-only normalization) gets a fresh 111-image gate.
+  # Every file (including permission-only normalization) gets a fresh 116-image gate.
   host_images_readable
   no_symlinks "$TARGET" "$SEND_REL"
   DEST_PARENT=$(dirname "$DEST")
@@ -118,6 +118,6 @@ done < "$WEB_MANIFEST"
 if [ "$APPLY" = true ]; then
  (cd "$TARGET" && sha256sum --strict --quiet -c "$WEB_MANIFEST") || fail 'Post-transfer checksums failed'
  host_images_verified
- printf 'APPLY_PASS files=195 deleted_existing=0\n'
+ printf 'APPLY_PASS files=196 deleted_existing=0\n'
 else printf 'DRY_RUN_PASS target_writes=0\n'; fi
 printf 'SUMMARY add=%s replace=%s unchanged=%s\n' "$ADD" "$REPLACE" "$UNCHANGED"

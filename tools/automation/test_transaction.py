@@ -71,4 +71,25 @@ class TransactionTests(unittest.TestCase):
  def test_marker_rejects_non_main(self):
   env={**os.environ,'GITHUB_REPOSITORY':'azizmohammadiadv-stack/theblackhat-deploy','GITHUB_REF':'refs/heads/ci/test','GITHUB_EVENT_NAME':'push','GITHUB_SHA':SHA}
   r=subprocess.run(['python3',str(TOOLS/'ci_ready.py')],env=env,capture_output=True,text=True);self.assertNotEqual(r.returncode,0)
+class DanaMigrationTests(unittest.TestCase):
+ setUp=TransactionTests.setUp
+ command=TransactionTests.command
+ run_tx=TransactionTests.run_tx
+ unchanged=TransactionTests.unchanged
+ def test_missing_private_font_writes_nothing(self):
+  row=next(r for r in self.assets if r['path'].endswith('dana-500.ttf'))
+  (self.target/row['path']).unlink();r=self.run_tx();self.assertNotEqual(r.returncode,0);self.unchanged()
+ def test_bad_private_font_hash_writes_nothing(self):
+  row=next(r for r in self.assets if r['path'].endswith('dana-800.ttf'))
+  (self.target/row['path']).write_bytes(b'WRONG FONT');r=self.run_tx();self.assertNotEqual(r.returncode,0);self.unchanged()
+ def test_new_css_missing_before_is_created_then_rollback_removes_only_it(self):
+  name='assets/static/dana-fa.css';(self.target/name).unlink()
+  r=self.run_tx();self.assertEqual(r.returncode,0,r.stdout+r.stderr)
+  r=subprocess.run(self.command('rollback'),capture_output=True,text=True,timeout=180)
+  self.assertEqual(r.returncode,0,r.stdout+r.stderr);self.assertFalse((self.target/name).exists())
+  self.old.pop(name);self.unchanged()
+ def test_font_symlink_refused(self):
+  row=next(r for r in self.assets if r['path'].endswith('dana-700.ttf'));p=self.target/row['path'];p.unlink();p.symlink_to(self.target/'index.html')
+  r=self.run_tx();self.assertNotEqual(r.returncode,0);self.unchanged()
+
 if __name__=='__main__':unittest.main(verbosity=2)

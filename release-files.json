@@ -5,14 +5,14 @@
   "files": [
     {
       "path": "404.html",
-      "sha256": "8dc930e96d1d6476a20b1e996ebfedfc63bff0deb2fbc9cb68258bee1e8425b2",
-      "bytes": 5234,
+      "sha256": "cbe78fefb9b3d7e820fa9ad359294ba8c1aa9f2bb67dec11c536046dc0be08c7",
+      "bytes": 5291,
       "mode": "0644"
     },
     {
       "path": "about.html",
-      "sha256": "6820d98e632b24c4160f5091046dafc022de22f2ec0e5e1d2852eda9a6611f35",
-      "bytes": 13687,
+      "sha256": "df829c5d428eefd84649868fd7c7deb46fb107da54e9af96e8d2b22337885b9e",
+      "bytes": 13744,
       "mode": "0644"
     },
     {
@@ -599,176 +599,176 @@
     },
     {
       "path": "case-azki-communication.html",
-      "sha256": "a27d0b6ede9f0d3fb8adba3d0d2f4b86adf49b825cd576a5695ce23c3df189e4",
-      "bytes": 10318,
+      "sha256": "4f0f5a8a8f706bc0eec85e3c32f6e03b082f21cfb2609f7f5f151c0ea40cc2c6",
+      "bytes": 10375,
       "mode": "0644"
     },
     {
       "path": "case-azki-elephant.html",
-      "sha256": "3a66f00114772cdd5fad91b1adc69b93f029794188ce84d39317fbba387bc9fe",
-      "bytes": 9943,
+      "sha256": "8eb6300a70acfda542cb0861b0ef40928b67595dbf0b4dae08d62ad15fc289a8",
+      "bytes": 10000,
       "mode": "0644"
     },
     {
       "path": "case-azki-seller.html",
-      "sha256": "1b4673897555b62397087c33abbe70361c3ecc7bb9e92a5d4e176435cd6e73bd",
-      "bytes": 9661,
+      "sha256": "61ce2083fb789772556a3aeabd0c84035d8a059a541190c6dc4d86c8cc291700",
+      "bytes": 9718,
       "mode": "0644"
     },
     {
       "path": "case-azki-trust.html",
-      "sha256": "a024b683624247ac884c0282b11db056591d4e0bcb1267d996e64c98bc366326",
-      "bytes": 8526,
+      "sha256": "4916de0e476f4fd129d06306cc1984291c7c550b142e7c5f778a95585c1af9a6",
+      "bytes": 8583,
       "mode": "0644"
     },
     {
       "path": "case-baman-campaign.html",
-      "sha256": "e64aee3f7e30d5de015a3b81a094eb9761a079de258e1b65eea0ec347e46db62",
-      "bytes": 7955,
+      "sha256": "d6ee92b41c11008c0f4fd01d4e666ade2a694216580ff299b7a15ca11a04c61f",
+      "bytes": 8012,
       "mode": "0644"
     },
     {
       "path": "case-baman-growth.html",
-      "sha256": "3bdcb30376ce855bf88d1f7ca2982b89638224928190413873abf0ade337dc70",
-      "bytes": 8200,
+      "sha256": "7992cb292f8f2a88f4198fe57938b2c0068f0b47ce1be8f6ffcede7ba87c70ce",
+      "bytes": 8257,
       "mode": "0644"
     },
     {
       "path": "case-baman-poetry.html",
-      "sha256": "7150a3b1db746f7539c27741ca0bea7e3abad0f0a6c486e35a5f0f6fe1031144",
-      "bytes": 8732,
+      "sha256": "da002827a8c3f3f75acc2f7322ad1b7fe6e7040ff7d87922a1800ee26eccaa06",
+      "bytes": 8789,
       "mode": "0644"
     },
     {
       "path": "case-baman-receipt.html",
-      "sha256": "e3fb31e068ac6fb2de37a927bc4c3d4083748f99f278fdfabe2fc592265f9d88",
-      "bytes": 7244,
+      "sha256": "40c73151187099c42913ad41c009962df26e0af6fe8260c5b8beed43844e0ddb",
+      "bytes": 7301,
       "mode": "0644"
     },
     {
       "path": "case-black-hat.html",
-      "sha256": "20cd6b217683a7c2ae2ba0c191f1390fc47b38b3b0e466538882b5c32d33e03d",
-      "bytes": 7095,
+      "sha256": "fffed2e9081b44e313704cd5c4397945a0eba53ec48f186c132bb3fdcdcf00b4",
+      "bytes": 7152,
       "mode": "0644"
     },
     {
       "path": "case-gmify.html",
-      "sha256": "d31c3aa9673f1794923323500f8beb878e6dc59c5c7577ae7d27c28e65ea1753",
-      "bytes": 11599,
+      "sha256": "2d1b30d4a41162bc9fd34f7a7bdcc11e2faeb21622691d7d0e725bec3bea1e51",
+      "bytes": 11656,
       "mode": "0644"
     },
     {
       "path": "case-hamrah-creative.html",
-      "sha256": "0d53e266419a2868c5d4033e86763d80833d7f5a35f5d8fc3a148196187b8e94",
-      "bytes": 10332,
+      "sha256": "f781180611bee169c54043104c7101564d01742e2d5324672cd4d2484a3da3f9",
+      "bytes": 10389,
       "mode": "0644"
     },
     {
       "path": "case-hamrah-growth.html",
-      "sha256": "27634cb469efa1bf51eb1217f7453ece5642b7f537a98d35acb6115e65e122a5",
-      "bytes": 9533,
+      "sha256": "bb7b816d27a3d6b015b672bcd2cefe7d59218e78b52ccdbbee77de13503451cf",
+      "bytes": 9590,
       "mode": "0644"
     },
     {
       "path": "case-hamrah-trust.html",
-      "sha256": "f044fdcbfd788f1db13fc7e67e68dfcd33036a2e6f98157e5a68926c0ae148fb",
-      "bytes": 10056,
+      "sha256": "f7c7e226dde30c5647ad7dd5e2fd6faa6f1706da0662a777f1d2bff4ca41d1d2",
+      "bytes": 10113,
       "mode": "0644"
     },
     {
       "path": "case-khanoumi-insight.html",
-      "sha256": "494ba5af775cc9713b1c8ade5fc823e83a48057680674a623fd961f102d5b7b1",
-      "bytes": 8347,
+      "sha256": "93ed2ed1a834e035503e0e1cd6f8d759c3bfe20b78c88ba3696284d8f48edcf3",
+      "bytes": 8404,
       "mode": "0644"
     },
     {
       "path": "case-khanoumi-sales.html",
-      "sha256": "89e22e18112bbb2de23bc27d1df33158805ecc2c7a7bc1d9aba09222abafcded",
-      "bytes": 9368,
+      "sha256": "0e51509d8449c395944a9adc5066013113a9be4188a0b7508d1526700b69fc55",
+      "bytes": 9425,
       "mode": "0644"
     },
     {
       "path": "case-khanoumi-voice.html",
-      "sha256": "1e8b1999d8b905ecf5360cdd5822b260f2180a4397ea0c7fbcb98c30ba8e1519",
-      "bytes": 8252,
+      "sha256": "26f5a3ff65c1064f66a6071feb3724bb224d06b887832f0607a31e16df0e7249",
+      "bytes": 8309,
       "mode": "0644"
     },
     {
       "path": "case-khanoumi.html",
-      "sha256": "a4a18358d29dcd81bb578efb0d2ea1606d3398f116f89e6daf93344ea961effe",
-      "bytes": 9727,
+      "sha256": "eb59f0d213f3319b9125b242f0faf5f985af16943cc3cb2b90816cd280fe3e1f",
+      "bytes": 9784,
       "mode": "0644"
     },
     {
       "path": "case-nikan-brand.html",
-      "sha256": "e07dac4c189d7fc938fc1d958db8984cbb635c635095d6e213989add573e5909",
-      "bytes": 10240,
+      "sha256": "c5e108d0071c5c372d1194e1456624049342f86d0a92ec25ed24539ae9e0f88a",
+      "bytes": 10297,
       "mode": "0644"
     },
     {
       "path": "case-nikan-digital.html",
-      "sha256": "907e1e97a7e443b090899acb45850190bea39d8f6393c67209d0a588a0c4ab5e",
-      "bytes": 8018,
+      "sha256": "da821a1fe1e4fae1aedcaee78de57ce8413d4a76956c3c676c99d1b66ae7b649",
+      "bytes": 8075,
       "mode": "0644"
     },
     {
       "path": "case-nikan-sensory.html",
-      "sha256": "b3175f09b4a07b7dbc90be96962b13b581fb179185e60eb0e9a13787bfa8cfac",
-      "bytes": 9778,
+      "sha256": "6f4a041d3ab662adc03b0ec0903262b83d4f3578dd06745a5af1272ca7499c69",
+      "bytes": 9835,
       "mode": "0644"
     },
     {
       "path": "case-nikan-story.html",
-      "sha256": "2019658dc8277ecae5aa9f2ea7b97907ee04eb4a6094c2ba6883cb885b8374b9",
-      "bytes": 10771,
+      "sha256": "3d76847bde0c667f3be790e15ae9a3303df8b9ad58df76eb2888ea7ae99cb1fb",
+      "bytes": 10828,
       "mode": "0644"
     },
     {
       "path": "case-nikan365.html",
-      "sha256": "1a550f84adf150fb6b8db66b75c62e742c6bfea59e2496ca48864025f20c0ca5",
-      "bytes": 8870,
+      "sha256": "bf3bdfd54dc195c3d8eddc23f8db7b14579d86593da2f3a2d686bb1ca1776b35",
+      "bytes": 8927,
       "mode": "0644"
     },
     {
       "path": "case-peikan.html",
-      "sha256": "cd006f1cfc66d3379c8fde73df1efa189554fb807790903b2287d104e15e9a2f",
-      "bytes": 10427,
+      "sha256": "fd6f94fbb59033d2e49c67dcd5736742f08a8f3c3baeece4301b033bc781b521",
+      "bytes": 10484,
       "mode": "0644"
     },
     {
       "path": "case-samf.html",
-      "sha256": "c7cc4292f89a46541692bc1ea46d84f1052b577357c7815989640c1647557f10",
-      "bytes": 7383,
+      "sha256": "4c05461fd047b8bfe71970075b7b1a6c47ef99bdd6f6f5b48f9c396c5da13298",
+      "bytes": 7440,
       "mode": "0644"
     },
     {
       "path": "cinema-resume.html",
-      "sha256": "c628672da8291a908657798bd3376edc74e44407610dac9be6caf13ad7271ca6",
-      "bytes": 6844,
+      "sha256": "fa8447ba29badca710ff9bccd02953f77fe9fc573708ca09bafb43c07eeebe52",
+      "bytes": 6901,
       "mode": "0644"
     },
     {
       "path": "cinema.html",
-      "sha256": "6ac2b167a7a17286a5d118265dc38ed2e588b996f245797055356b6473f5d2ba",
-      "bytes": 7821,
+      "sha256": "102e43ad67a18c0af2dec24d7fca6a5448cb1f8d55e3d0a3c62d66d8c7792879",
+      "bytes": 7878,
       "mode": "0644"
     },
     {
       "path": "confession.html",
-      "sha256": "10b178a11163985719d1607e030489c09e173faf89acdbbd406f569076bbacac",
-      "bytes": 21654,
+      "sha256": "8bd17f3673b995246e8aa5a256ad07e28e388f348ff4ea6a47e95b6acbf89ab8",
+      "bytes": 21711,
       "mode": "0644"
     },
     {
       "path": "contact.html",
-      "sha256": "efa43fe6e5a8baa7f646eaef34b5e169d5c2d2b3c4ebdedbd3f3c0e2c6875213",
-      "bytes": 6657,
+      "sha256": "2d144645aadff0be964d9e234628da936685cbfa860d87166fd380f4e9cfe421",
+      "bytes": 6714,
       "mode": "0644"
     },
     {
       "path": "detective.html",
-      "sha256": "cf5e43c8387a22f323304c23dd9524dfd7c069ed93cb667c37f74f38dffba177",
-      "bytes": 16681,
+      "sha256": "7fed97534cd4c3af4936fed6a1f8a1fd940e4ade46fd19e365a515e5d09e1320",
+      "bytes": 16738,
       "mode": "0644"
     },
     {
@@ -1061,32 +1061,32 @@
     },
     {
       "path": "evidence.html",
-      "sha256": "e75d3ff6c2a1b61de33d52c5bf8b2a590a365c3259f8653a7fb50da4e11abd52",
-      "bytes": 23224,
+      "sha256": "9f39df3ace444943656da0354a958b716b8c38e1f4dfabf0c4409ed358b15b74",
+      "bytes": 23281,
       "mode": "0644"
     },
     {
       "path": "future.html",
-      "sha256": "c9af2851f9c1d2b5a32408854988ef5dd7c9f5c07c08f1a67add66845ee7eef4",
-      "bytes": 13371,
+      "sha256": "c1527e80aeb02b58c086d9b38beba8a3ffaa486a51863f6b66ec268d9f4c2fa9",
+      "bytes": 13428,
       "mode": "0644"
     },
     {
       "path": "index.html",
-      "sha256": "7fbd1de4205f8272bddf3448298e084e7b49c14007a79046cd2ababb91f4fd60",
-      "bytes": 186137,
+      "sha256": "5934738f774c5417d1effa47fdd5fe38851664747611d824ba1dc7cbea8a61db",
+      "bytes": 186194,
       "mode": "0644"
     },
     {
       "path": "kitchen.html",
-      "sha256": "0adf61eef1a7a84d64cef6514890c347d472006e52893c629a21e07e41ee022e",
-      "bytes": 21988,
+      "sha256": "30bf5029e68951b6bc5a49f5db11287ebd0f2c4e5aba073ecdc4d45348964a05",
+      "bytes": 22045,
       "mode": "0644"
     },
     {
       "path": "professional-resume.html",
-      "sha256": "59b1d9e867f31f113664c616bb5eaa2552f45c0d233d1c449b8d4bc758b40847",
-      "bytes": 11137,
+      "sha256": "f7cb4d0f9660d8e5c178a9a68bf1f0f2dcb2e71f66597dae88efdd9eab44ff3b",
+      "bytes": 11194,
       "mode": "0644"
     },
     {
@@ -1103,74 +1103,80 @@
     },
     {
       "path": "thinking-room.html",
-      "sha256": "2fc3d4d0eb93242ab4de6b1a96845a8f75826ecb9212a846e5fffa9c412cabfb",
-      "bytes": 13642,
+      "sha256": "aaca3418ce3b7a89526f5c5e504ec5e3334827eb6a7e5bca249e22225e8fce61",
+      "bytes": 13699,
       "mode": "0644"
     },
     {
       "path": "unclassroom.html",
-      "sha256": "4fd772d8db3d2220def2f7bf8a039086eaa6486e0c31384753e0505a9c6b2a1e",
-      "bytes": 18317,
+      "sha256": "135accfda4267037d603ea4645dbd29d50ac695884ad678c9deabf2ae302e9e1",
+      "bytes": 18374,
       "mode": "0644"
     },
     {
       "path": "witnesses.html",
-      "sha256": "67f77996d2eaaf71a4032d167a3b71c647d7e322ef04cb2951038443445886fb",
-      "bytes": 6366,
+      "sha256": "5d24023febc0a5fe2d16fa846f217af625b249e735c5ccd60dc29575fdba4985",
+      "bytes": 6423,
       "mode": "0644"
     },
     {
       "path": "workshop-cooking-words.html",
-      "sha256": "0c95c3e4fa6ad33c00bb7ef17a0c20c6a96311ba76c48f6cb397a96638af2108",
-      "bytes": 10512,
+      "sha256": "9d7d324e045b4c62f6350308db34b1a84fa25ab63fe3b7803508ad5f88a070ad",
+      "bytes": 10569,
       "mode": "0644"
     },
     {
       "path": "workshop-creative-gym.html",
-      "sha256": "26d6c8ee1b1aea5fa4380120153b1b15bb027ea9bf9f0e75acd3712d57cac0da",
-      "bytes": 8777,
+      "sha256": "9b0f126d9ef6e2ecc484f0b9314c255cf3442c18ec184b6131eaf9e8cf1bcb5b",
+      "bytes": 8834,
       "mode": "0644"
     },
     {
       "path": "workshop-customer.html",
-      "sha256": "0e1a4bdfdc841bc8b4172c5bba2545b7de8e99d05841e02f32d1a78904d8be9a",
-      "bytes": 8705,
+      "sha256": "e6c8a6af3036b10c6eba95cca433eaebf43a2e4e6426e13ab6ebbe1ebd4ab663",
+      "bytes": 8762,
       "mode": "0644"
     },
     {
       "path": "workshop-insight.html",
-      "sha256": "abc6ea093a8e5f9e0c7e5e647b5ab8b3c3cd6572c5261b885002bbb7062a3dc1",
-      "bytes": 8949,
+      "sha256": "462241b3130b87cc7f31fef9ca69cd0a38d105957d923a66d91b65ea757958b8",
+      "bytes": 9006,
       "mode": "0644"
     },
     {
       "path": "workshop-puzzle.html",
-      "sha256": "ee470a232175c79c415663b3856066ea37054c2c7a93b5d84dbe880ac5f4c457",
-      "bytes": 8723,
+      "sha256": "ba38d95f37da9957ace93ae38a2ce20619595fab3117e49588f106262955c069",
+      "bytes": 8780,
       "mode": "0644"
     },
     {
       "path": "workshop-seeing.html",
-      "sha256": "b781b5cfed1b2c18cbd5b0cb7c5000c869c535ad91a6f32eb0587d6922b18ab9",
-      "bytes": 8522,
+      "sha256": "d4d2f3f39c92c4b1f2236f7334a67697645ab83d99f30e284836cd65090c92ce",
+      "bytes": 8579,
       "mode": "0644"
     },
     {
       "path": "workshop-story-brands.html",
-      "sha256": "ef01dd145b3cb3504fe83003c12931b314e283f66b03acc42b15ef778135f6df",
-      "bytes": 9221,
+      "sha256": "1606b320c2e5a7e3069706a6d1572e4b5332af37c9158cdec5d900d1b0a8220f",
+      "bytes": 9278,
       "mode": "0644"
     },
     {
       "path": "workshop-writing.html",
-      "sha256": "df8bef3f84116b14d8195205e931a63154fa6ad78a4b68d6a608edc41cd70c5c",
-      "bytes": 8930,
+      "sha256": "767c98ae427bf72d9e6573d41eb0910c3d16a322b3082eeb2b48ed717f03fe7d",
+      "bytes": 8987,
       "mode": "0644"
     },
     {
       "path": "writers.html",
-      "sha256": "431b3d6f785a2c3971ffa6a2f2ebc10841490e1acbb683b111a540fb6906f738",
-      "bytes": 25180,
+      "sha256": "c1340b5a70b2ccf6429965b11dac6c2ff20d72649273b1e7b9276e2b75929a8c",
+      "bytes": 25237,
+      "mode": "0644"
+    },
+    {
+      "path": "assets/static/dana-fa.css",
+      "sha256": "f19949f79d66856f8f9d2773b5bec0379e063d7d919d1bff0b452ba59972a2f6",
+      "bytes": 1781,
       "mode": "0644"
     }
   ],
@@ -1182,7 +1188,7 @@
     "repository": "azizmohammadiadv-stack/theblackhat",
     "branch": "phase09g-final",
     "public_content_manifest_sha256": "99ada5bcccff093166d6776f1d117f9b8c6c01a132f3fbb2f915ebbad22c031c",
-    "public_files": 195,
+    "public_files": 196,
     "host_only_assets": 111,
     "html_routes": 96,
     "viewport_tests": 384,
@@ -1231,5 +1237,22 @@
     "author_authorized_local_exception_to_freeze": true,
     "commit_push_deploy_authorized": true,
     "preserve_homepage_freeze_outside_this_amendment": true
+  },
+  "dana_typography": {
+    "source_commit": "8085b3e97256aeb081fde8d62290289f066aad1c",
+    "persian_pages": 48,
+    "font_weights": [
+      400,
+      500,
+      600,
+      700,
+      800
+    ],
+    "english_content_unchanged": true,
+    "font_bytes_in_repository": false,
+    "status": "TECHNICAL_CI_CANDIDATE_OWNER_MANAGES_LICENSE_SCOPE",
+    "owner_purchase_declaration": "Owner states Dana was purchased previously and is used on other owned websites.",
+    "new_domain_license_scope": "OWNER_RESPONSIBILITY_NOT_VERIFIED_NOT_A_TECHNICAL_APPROVAL",
+    "previous_browser_qa": "97 combinations PASS; not repeated"
   }
 }

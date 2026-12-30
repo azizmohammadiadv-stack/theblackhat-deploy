@@ -26,7 +26,7 @@ while read -r EXPECTED REL EXTRA || [ -n "${EXPECTED}${REL}${EXTRA}" ]; do
  [ "$GOT" = "$EXPECTED" ] || { printf 'HEALTH_HASH_FAIL %s\n' "$REL";exit 1; }
  N=$((N + 1))
 done < "$MANIFEST"
-[ "$N" -eq 195 ] || exit 2
+case "$N" in 195|196) :;; *) exit 2;; esac
 for LOCALE in '' en/; do
  CODE=$(curl --silent --show-error --proto "$PROTOCOL" --proto-redir "$PROTOCOL" --connect-timeout 8 --max-time 25 --output "$OUTPUT/body" --write-out '%{http_code}' "$BASE/${LOCALE}__blackhat_missing_$SHA") || exit 1
  [ "$CODE" = 404 ] || { printf 'HEALTH_404_FAIL %s\n' "$LOCALE";exit 1; }

@@ -24,7 +24,8 @@ safe_web() {
 }
 safe_asset() {
  safe_relative "$1"
- case "$1" in assets/media/*.png|assets/media/*.webp|assets/media/*.jpg|assets/media/*.jpeg|assets/media/*.svg) ;;
+ case "$1" in assets/fonts/dana-local/dana-400.ttf|assets/fonts/dana-local/dana-500.ttf|assets/fonts/dana-local/dana-600.ttf|assets/fonts/dana-local/dana-700.ttf|assets/fonts/dana-local/dana-800.ttf) ;;
+  assets/media/*.png|assets/media/*.webp|assets/media/*.jpg|assets/media/*.jpeg|assets/media/*.svg) ;;
   *) fail "Invalid host-only dependency: $1";;
  esac
 }
@@ -54,7 +55,7 @@ load_manifests() {
   case "$WEB_NAMES" in *"|$LM_REL|"*) fail "Duplicate release path: $LM_REL";; esac
   WEB_NAMES=$WEB_NAMES$LM_REL'|'; WEB_COUNT=$((WEB_COUNT + 1))
  done < "$WEB_MANIFEST"
- [ "$WEB_COUNT" -eq 195 ] || fail 'Release must contain exactly 195 approved web files'
+ [ "$WEB_COUNT" -eq 196 ] || fail 'Release must contain exactly 196 approved web files'
  HOST_NAMES='|'; HOST_COUNT=0
  while read -r LM_HASH LM_REL LM_EXTRA || [ -n "${LM_HASH}${LM_REL}${LM_EXTRA}" ]; do
   [ -z "$LM_EXTRA" ] || fail 'Unexpected host manifest columns'
@@ -62,7 +63,7 @@ load_manifests() {
   case "$HOST_NAMES" in *"|$LM_REL|"*) fail "Duplicate dependency path: $LM_REL";; esac
   HOST_NAMES=$HOST_NAMES$LM_REL'|'; HOST_COUNT=$((HOST_COUNT + 1))
  done < "$HOST_MANIFEST"
- [ "$HOST_COUNT" -eq 111 ] || fail 'Exactly 111 approved host images are required'
+ [ "$HOST_COUNT" -eq 116 ] || fail 'Exactly 116 approved host images are required'
 }
 validate_web_tree() {
  VW_ROOT=$1
@@ -86,7 +87,7 @@ host_images_readable() {
   [ -f "$TARGET/$HR_REL" ] && [ -r "$TARGET/$HR_REL" ] || fail "Required host image missing or unreadable: $HR_REL"
   HR_COUNT=$((HR_COUNT + 1))
  done < "$HOST_MANIFEST"
- [ "$HR_COUNT" -eq 111 ] || fail 'Host-image preflight count differs from 111'
+ [ "$HR_COUNT" -eq 116 ] || fail 'Host-image preflight count differs from 116'
 }
 host_images_verified() {
  host_images_readable

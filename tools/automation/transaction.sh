@@ -140,4 +140,4 @@ host_images_verified
 /bin/sh "$AGENT/health.sh" "$WEB_MANIFEST" "$BASE" "$STATE/health-after" "$SHA" "$MODE"
 printf '%s\n' "$SHA" > "$STATE/current.sha.new";mv -f "$STATE/current.sha.new" "$STATE/current.sha"
 APPLYING=false;rm -f "$STATE/pending.sha"
-printf 'DEPLOY_PASS sha=%s files=195 writes=%s deleted_existing=0\n' "$SHA" "$WRITES"
+printf 'DEPLOY_PASS sha=%s files=%s writes=%s deleted_existing=0\n' "$SHA" "$WEB_COUNT" "$WRITES"

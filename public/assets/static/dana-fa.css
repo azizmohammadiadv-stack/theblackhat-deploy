@@ -1,0 +1,15 @@
+/* Private local review only. No font binaries may enter the public repository. */
+@font-face{font-family:BlackHatDana;src:url("/assets/fonts/dana-local/dana-400.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:BlackHatDana;src:url("/assets/fonts/dana-local/dana-500.ttf") format("truetype");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:BlackHatDana;src:url("/assets/fonts/dana-local/dana-600.ttf") format("truetype");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:BlackHatDana;src:url("/assets/fonts/dana-local/dana-700.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:BlackHatDana;src:url("/assets/fonts/dana-local/dana-800.ttf") format("truetype");font-weight:800;font-style:normal;font-display:swap}
+html[lang="fa"] body{font-family:BlackHatDana!important;font-weight:400;font-synthesis:none}
+html[lang="fa"] body :not(svg):not(svg *):not(.wordmark):not(.wordmark *){font-family:BlackHatDana!important}
+html[lang="fa"] :is(p,li,dd,dt,small,figcaption,blockquote,input,textarea,select){font-weight:400!important}
+html[lang="fa"] :is(h1,.hero h1){font-weight:800!important}
+html[lang="fa"] :is(h2,h3,h4,h5,h6,strong,b){font-weight:700!important}
+html[lang="fa"] :is(nav,button,.btn,.button,.cta,[role="button"],.header-contact,.contact-links a){font-weight:500!important}
+html[lang="fa"] :is(.role-card h3,.role-portrait-link h3,.role-name){font-weight:600!important}
+html[lang="fa"] :is(h1,h2,h3,h4,h5,h6,button,.btn,.button,.cta,nav,.role-name) :not(strong):not(b){font-weight:inherit!important}
+/* Sizes, line heights, tracking, direction, text alignment and motion remain inherited from the approved styles. */

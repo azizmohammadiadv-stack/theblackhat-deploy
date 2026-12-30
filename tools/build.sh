@@ -22,4 +22,4 @@ while read -r B_HASH B_REL B_EXTRA || [ -n "${B_HASH}${B_REL}${B_EXTRA}" ]; do
 done < "$WEB_MANIFEST"
 (cd "$BUILD" && find . -type f -exec chmod 0644 '{}' + && find . -type d -exec chmod 0755 '{}' +)
 validate_web_tree "$BUILD"
-printf 'BUILD_PASS files=195 output=build runtime=POSIX_SHELL\n'
+printf 'BUILD_PASS files=196 output=build runtime=POSIX_SHELL\n'

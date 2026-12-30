@@ -21,7 +21,7 @@ def main():
   if all(map(check,probes)):
    with ThreadPoolExecutor(max_workers=4) as pool:healthy=all(pool.map(check,rows))
    if healthy:
-    print('ACTUAL_PRODUCTION_VERIFIED sha='+sha+' files=195 domain=theblackhat.ir')
+    print('ACTUAL_PRODUCTION_VERIFIED sha='+sha+' files=196 domain=theblackhat.ir')
     summary=os.environ.get('GITHUB_STEP_SUMMARY')
     if summary:
      with open(summary,'a') as f:f.write('## Production verified\n195 actual HTTPS file hashes match `'+sha+'`.\n')

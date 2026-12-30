@@ -1,5 +1,5 @@
 {
-  "purpose": "Required host-only dependencies; image bytes are not bundled or transferred",
+  "purpose": "111 existing host-only images and five private host-only Dana font prerequisites; no binary bytes in Git",
   "files": [
     {
       "path": "assets/media/0304e5081ed1f763965f.png",
@@ -555,6 +555,31 @@
       "path": "assets/media/phase09g/contact/back-view.png",
       "sha256": "10fdbafd512ea86a8669ee99b335055e5fbbbf25f1d217cdbe463a18bc3c242f",
       "bytes": 598194
+    },
+    {
+      "path": "assets/fonts/dana-local/dana-400.ttf",
+      "sha256": "ee5a6a83cfff404ee22b7dbaf4624057d4c71bfefe8bf492af42e6ef65b4a486",
+      "bytes": 87424
+    },
+    {
+      "path": "assets/fonts/dana-local/dana-500.ttf",
+      "sha256": "6d4e1257e8f36891ce8afee3fb797851e84f3905ec097a499a2f37914707cd01",
+      "bytes": 87164
+    },
+    {
+      "path": "assets/fonts/dana-local/dana-600.ttf",
+      "sha256": "f1cec4b19cfe34a4c0e0df90c311469b4f3a29c99a8429b36acb25648f5e4a8c",
+      "bytes": 86792
+    },
+    {
+      "path": "assets/fonts/dana-local/dana-700.ttf",
+      "sha256": "2cb6cc08afbb0e07e0e0dc908df8f4b600293a9083644d758f20570768b502e9",
+      "bytes": 86452
+    },
+    {
+      "path": "assets/fonts/dana-local/dana-800.ttf",
+      "sha256": "0bf0da1482a8de72ec108e69920f61aea84813e0c3f343ac45c114c225b64337",
+      "bytes": 85344
     }
   ]
 }
