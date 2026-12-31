@@ -971,7 +971,7 @@
     },
     {
       "path": "en/index.html",
-      "sha256": "59301bb63aa14960c6802617b5b895ae062db09fbf7e4514b347841f7c501358",
+      "sha256": "c210e9293987edf02cb605a68605014a17e4054fa1736b3f6e6c0a1ab68fafb2",
       "bytes": 183111,
       "mode": "0644"
     },
@@ -1073,7 +1073,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "5934738f774c5417d1effa47fdd5fe38851664747611d824ba1dc7cbea8a61db",
+      "sha256": "5a0098e4111c90f3e8d2f104da998faeeaa0017ffef8955f0b6fd7c39b6d2716",
       "bytes": 186194,
       "mode": "0644"
     },
